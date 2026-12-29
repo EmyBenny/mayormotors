@@ -337,7 +337,7 @@ export default function App() {
     <div className="min-h-screen bg-[#060608] text-[#F8FAFC]">
       {/* Strict 3-Zone Top Navigation Bar */}
       <header className="sticky top-0 z-40 border-b border-white/10 bg-[#060608]/95 backdrop-blur-md">
-        <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-8 px-6">
+        <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-3 px-4 sm:gap-8 sm:px-6">
           {/* Zone 1: Brand Mark */}
           <a
             href="#/"
@@ -392,20 +392,26 @@ export default function App() {
           </nav>
 
           {/* Zone 3: Primary Action */}
-          <div className="flex shrink-0 items-center gap-3">
+          <div className="flex shrink-0 items-center gap-2 sm:gap-3">
             <button
               type="button"
+              aria-label={`Open cart (${cart.length} ${cart.length === 1 ? 'item' : 'items'})`}
               onClick={() => setCartOpen(true)}
-              className="inline-flex items-center gap-2 rounded-lg bg-[#DC2626] px-4 py-2 text-sm font-semibold text-white whitespace-nowrap shrink-0 transition-colors hover:bg-[#B91C1C]"
+              className="relative inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-white/15 bg-[#12141A] text-white transition-colors hover:border-white/30 hover:bg-white/10 sm:h-auto sm:w-auto sm:gap-2 sm:border-transparent sm:bg-[#DC2626] sm:px-4 sm:py-2 sm:text-sm sm:font-semibold sm:whitespace-nowrap sm:hover:bg-[#B91C1C]"
             >
               <ShoppingBag className="h-4 w-4" />
-              <span>Cart ({cart.length})</span>
+              <span className="hidden sm:inline">Cart ({cart.length})</span>
+              {cart.length > 0 && (
+                <span className="absolute -top-1 -right-1 flex h-4 min-w-4 items-center justify-center rounded-full bg-[#DC2626] px-1 font-mono text-[10px] font-semibold leading-none text-white sm:hidden">
+                  {cart.length}
+                </span>
+              )}
             </button>
             <button
               type="button"
               aria-label="Toggle navigation menu"
               onClick={() => setMobileMenuOpen((prev) => !prev)}
-              className="flex h-10 w-10 items-center justify-center rounded-lg border border-white/10 text-zinc-200 md:hidden"
+              className="flex h-9 w-9 items-center justify-center rounded-lg border border-white/10 text-zinc-200 md:hidden"
             >
               {mobileMenuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
             </button>

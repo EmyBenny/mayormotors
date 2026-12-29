@@ -5,9 +5,19 @@ interface VehicleImageProps {
   src: string;
   alt: string;
   className?: string;
+  loading?: 'eager' | 'lazy';
+  decoding?: 'sync' | 'async' | 'auto';
+  fetchPriority?: 'high' | 'low' | 'auto';
 }
 
-export function VehicleImage({ src, alt, className = '' }: VehicleImageProps) {
+export function VehicleImage({
+  src,
+  alt,
+  className = '',
+  loading = 'lazy',
+  decoding = 'async',
+  fetchPriority = 'auto',
+}: VehicleImageProps) {
   const [failed, setFailed] = useState(false);
 
   if (failed || !src) {
@@ -25,6 +35,9 @@ export function VehicleImage({ src, alt, className = '' }: VehicleImageProps) {
     <img
       src={src}
       alt={alt}
+      loading={loading}
+      decoding={decoding}
+      fetchPriority={fetchPriority}
       referrerPolicy="no-referrer"
       onError={() => setFailed(true)}
       className={`object-cover ${className}`}

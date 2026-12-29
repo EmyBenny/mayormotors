@@ -26,6 +26,20 @@ export default defineConfig(() => {
             fs.cpSync(srcAssets, distAssets, {recursive: true, force: true});
           }
         },
+        transformIndexHtml() {
+          return [
+            {
+              tag: 'link',
+              attrs: {
+                rel: 'preload',
+                as: 'image',
+                href: '/src/assets/images/hero_mayor_showroom_1798531801834.jpg',
+                fetchpriority: 'high',
+              },
+              injectTo: 'head-prepend',
+            },
+          ];
+        },
       },
     ],
     // Pre-bundle pre-installed React hook libraries at boot so lazy discovery
@@ -37,6 +51,21 @@ export default defineConfig(() => {
       dedupe: ['react', 'react-dom'],
       alias: {
         '@': path.resolve(__dirname, '.'),
+      },
+    },
+    build: {
+      rollupOptions: {
+        output: {
+          manualChunks(id: string) {
+            if (id.includes('node_modules/react-dom') || id.includes('node_modules/react/')) {
+              return 'react-vendor';
+            }
+            if (id.includes('node_modules/lucide-react')) {
+              return 'icons';
+            }
+            return undefined;
+          },
+        },
       },
     },
     server: {

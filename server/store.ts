@@ -19,6 +19,7 @@ import {
   DEALERSHIP_LOCATIONS,
   NGN_TO_USD_RATE,
 } from '../src/lib/constants.ts';
+import { createSeedVehicles } from '../src/lib/seedCatalog.ts';
 
 const DATA_DIR = path.resolve(process.cwd(), 'data');
 const DATA_FILE = path.join(DATA_DIR, 'mayor-motors-store.json');
@@ -738,7 +739,7 @@ function createInitialDb(): PersistedDatabase {
   return {
     version: 1,
     lastSyncedAt: ts,
-    vehicles: seedVehicles(),
+    vehicles: createSeedVehicles(),
     orders: [],
     financingRequests: [],
     inspections: [],
@@ -747,7 +748,7 @@ function createInitialDb(): PersistedDatabase {
         id: makeId('log'),
         timestamp: ts,
         type: 'vehicle_added',
-        summary: 'Initialized multi-location inventory sync across Agbor HQ, Asaba Hub, and Lagos Yard (8 models, 6 photos each).',
+        summary: 'Initialized multi-location inventory sync across Agbor HQ, Asaba Hub, and Lagos Yard (30 models, 6 photos each).',
         actor: 'System Sync',
         location: 'All Branches',
       },
@@ -770,6 +771,13 @@ class MayorMotorsStore {
         const parsed = JSON.parse(raw) as Partial<PersistedDatabase>;
         if (Array.isArray(parsed.vehicles) && parsed.vehicles.length > 0) {
           const upgraded = parsed.vehicles.map((v) => enrichVehicle(v));
+          const existingIds = new Set(upgraded.map((v) => v.id));
+          const seeds = createSeedVehicles();
+          for (const seed of seeds) {
+            if (!existingIds.has(seed.id)) {
+              upgraded.push(seed);
+            }
+          }
           const db: PersistedDatabase = {
             version: typeof parsed.version === 'number' ? parsed.version : 1,
             lastSyncedAt: typeof parsed.lastSyncedAt === 'string' ? parsed.lastSyncedAt : nowIso(),

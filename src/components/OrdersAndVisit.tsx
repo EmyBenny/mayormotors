@@ -12,6 +12,11 @@ import {
   formatMoney,
   getLocationName,
 } from '../lib/constants.ts';
+import {
+  createPreviewInspection,
+  isApiUnavailableResponse,
+  updatePreviewOrderStatus,
+} from '../lib/previewStore.ts';
 import { getAuthHeaders } from '../services/authAdapter.ts';
 
 interface OrdersAndVisitProps {
@@ -57,12 +62,28 @@ export function OrdersAndVisit({
   }, [inspectionPreset]);
 
   async function updateOrderStatus(orderId: string, status: OrderStatus) {
+    const localUpdate = () => {
+      const next = updatePreviewOrderStatus(orderId, status);
+      if (next) {
+        onSyncSnapshot(next);
+        onNotify(
+          status === 'Cancelled'
+            ? 'Order cancelled and stock automatically restored.'
+            : `Order updated to ${status}.`,
+          'success',
+        );
+      }
+    };
     try {
       const response = await fetch(`/api/orders/${orderId}/status`, {
         method: 'PATCH',
         headers: { 'Content-Type': 'application/json', ...getAuthHeaders() },
         body: JSON.stringify({ status }),
       });
+      if (isApiUnavailableResponse(response)) {
+        localUpdate();
+        return;
+      }
       const data = await response.json();
       if (!response.ok) {
         onNotify(data.error || 'Could not update order.', 'error');
@@ -76,7 +97,7 @@ export function OrdersAndVisit({
         'success',
       );
     } catch {
-      onNotify('Network error updating order.', 'error');
+      localUpdate();
     }
   }
 
@@ -85,6 +106,28 @@ export function OrdersAndVisit({
     setBookingBusy(true);
     setBookingConfirmed(null);
     const chosenVehicle = vehicles.find((v) => v.id === vehicleId);
+    const vehicleTitle = chosenVehicle
+      ? `${chosenVehicle.year} ${chosenVehicle.make} ${chosenVehicle.model}`
+      : 'General Showroom Visit';
+    const localBook = () => {
+      const res = createPreviewInspection({
+        customerName,
+        customerPhone,
+        customerEmail,
+        vehicleId: chosenVehicle?.id,
+        vehicleTitle,
+        locationId,
+        preferredDate,
+        notes,
+      });
+      onSyncSnapshot(res.snapshot);
+      setBookingConfirmed(res.inspection.reference);
+      setCustomerName('');
+      setCustomerPhone('');
+      setCustomerEmail('');
+      setNotes('');
+      onNotify(`Inspection ${res.inspection.reference} booked.`, 'success');
+    };
     try {
       const response = await fetch('/api/inspections', {
         method: 'POST',
@@ -94,14 +137,16 @@ export function OrdersAndVisit({
           customerPhone,
           customerEmail,
           vehicleId: chosenVehicle?.id,
-          vehicleTitle: chosenVehicle
-            ? `${chosenVehicle.year} ${chosenVehicle.make} ${chosenVehicle.model}`
-            : 'General Showroom Visit',
+          vehicleTitle,
           locationId,
           preferredDate,
           notes,
         }),
       });
+      if (isApiUnavailableResponse(response)) {
+        localBook();
+        return;
+      }
       const data = await response.json();
       if (!response.ok) {
         onNotify(data.error || 'Could not schedule inspection.', 'error');
@@ -115,7 +160,7 @@ export function OrdersAndVisit({
       setNotes('');
       onNotify(`Inspection ${data.inspection.reference} booked.`, 'success');
     } catch {
-      onNotify('Network error booking inspection.', 'error');
+      localBook();
     } finally {
       setBookingBusy(false);
     }

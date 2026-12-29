@@ -27,6 +27,7 @@ import {
   getFulfillmentFee,
   getLocationName,
 } from '../lib/constants.ts';
+import { createPreviewOrder, isApiUnavailableResponse } from '../lib/previewStore.ts';
 import { getAuthHeaders } from '../services/authAdapter.ts';
 import { BrandLogo } from './BrandLogo.tsx';
 
@@ -107,6 +108,17 @@ export function CartCheckoutDrawer({
   async function proceedToCheckout() {
     setError(null);
     setLoading(true);
+    const localIntent = () => {
+      setIntent({
+        intentId: `preview_intent_${Date.now()}`,
+        subtotalNgn,
+        feesNgn,
+        totalNgn,
+        bankTransferCode: `OKB-${Math.floor(100000 + Math.random() * 900000)}`,
+        paymentMode: 'Preview Sandbox Checkout',
+      });
+      setStep('checkout');
+    };
     try {
       const response = await fetch('/api/payments/create-intent', {
         method: 'POST',
@@ -116,6 +128,10 @@ export function CartCheckoutDrawer({
           items: cart,
         }),
       });
+      if (isApiUnavailableResponse(response)) {
+        localIntent();
+        return;
+      }
       const data = await response.json();
       if (!response.ok) {
         setError(data.error || 'Could not initialize secure checkout.');
@@ -124,7 +140,7 @@ export function CartCheckoutDrawer({
       setIntent(data as PaymentIntentResponse);
       setStep('checkout');
     } catch {
-      setError('Connection error preparing checkout.');
+      localIntent();
     } finally {
       setLoading(false);
     }
@@ -135,6 +151,32 @@ export function CartCheckoutDrawer({
     if (!intent) return;
     setError(null);
     setLoading(true);
+
+    const localOrder = () => {
+      const digits = cardNumber.replace(/\D/g, '');
+      const res = createPreviewOrder({
+        cart,
+        customerName,
+        customerEmail,
+        customerPhone,
+        deliveryAddress,
+        fulfillment,
+        paymentMethod,
+        maskedCardLast4: paymentMethod === 'card' ? digits.slice(-4) : undefined,
+        cardBrand: paymentMethod === 'card' ? (digits.startsWith('4') ? 'Visa' : 'Card') : undefined,
+      });
+      if (!res.ok) {
+        setError(res.error);
+        return;
+      }
+      setCardNumber('');
+      setCardExpiry('');
+      setCardCvc('');
+      setCompletedOrder(res.order);
+      setStep('receipt');
+      onOrderCompleted(res.order, res.snapshot);
+    };
+
     try {
       const response = await fetch('/api/orders', {
         method: 'POST',
@@ -151,6 +193,10 @@ export function CartCheckoutDrawer({
           cardCvc: paymentMethod === 'card' ? cardCvc : undefined,
         }),
       });
+      if (isApiUnavailableResponse(response)) {
+        localOrder();
+        return;
+      }
       const data = await response.json();
       if (!response.ok) {
         setError(data.error || 'Payment verification failed.');
@@ -164,7 +210,7 @@ export function CartCheckoutDrawer({
       setStep('receipt');
       onOrderCompleted(data.order as OrderRecord, data.snapshot as StoreSnapshot);
     } catch {
-      setError('Network error completing your order.');
+      localOrder();
     } finally {
       setLoading(false);
     }

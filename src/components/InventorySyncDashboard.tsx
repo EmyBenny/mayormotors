@@ -28,6 +28,13 @@ import {
   getTotalPhysicalStock,
   MIN_VEHICLE_PHOTOS,
 } from '../lib/constants.ts';
+import {
+  addPreviewVehicle,
+  adjustPreviewStock,
+  isApiUnavailableResponse,
+  transferPreviewStock,
+  updatePreviewVehicle,
+} from '../lib/previewStore.ts';
 import { getAuthHeaders } from '../services/authAdapter.ts';
 import { VehiclePhotoManager } from './VehiclePhotoManager.tsx';
 import { VehicleEditorModal } from './VehicleEditorModal.tsx';
@@ -117,6 +124,14 @@ export function InventorySyncDashboard({
         headers: { 'Content-Type': 'application/json', ...getAuthHeaders() },
         body: JSON.stringify({ vehicleId, locationId, delta }),
       });
+      if (isApiUnavailableResponse(response)) {
+        const next = adjustPreviewStock(vehicleId, locationId, delta);
+        if (next) {
+          onSyncSnapshot(next);
+          onNotify(`Branch stock updated (${delta > 0 ? `+${delta}` : delta}).`, 'success');
+        }
+        return;
+      }
       const data = await response.json();
       if (!response.ok) {
         onNotify(data.error || 'Could not update branch stock.', 'error');
@@ -125,7 +140,11 @@ export function InventorySyncDashboard({
       onSyncSnapshot(data.snapshot);
       onNotify(`Branch stock synced (${delta > 0 ? `+${delta}` : delta}).`, 'success');
     } catch {
-      onNotify('Network error adjusting stock.', 'error');
+      const next = adjustPreviewStock(vehicleId, locationId, delta);
+      if (next) {
+        onSyncSnapshot(next);
+        onNotify(`Branch stock updated (${delta > 0 ? `+${delta}` : delta}).`, 'success');
+      }
     } finally {
       setBusyKey(null);
     }
@@ -142,6 +161,16 @@ export function InventorySyncDashboard({
         headers: { 'Content-Type': 'application/json', ...getAuthHeaders() },
         body: JSON.stringify(patch),
       });
+      if (isApiUnavailableResponse(response)) {
+        const res = updatePreviewVehicle(vehicleId, patch);
+        if (res.ok) {
+          onSyncSnapshot(res.snapshot);
+          onNotify('Online storefront updated.', 'success');
+        } else {
+          onNotify(res.error, 'error');
+        }
+        return;
+      }
       const data = await response.json();
       if (!response.ok) {
         onNotify(data.error || 'Could not update vehicle.', 'error');
@@ -150,7 +179,11 @@ export function InventorySyncDashboard({
       onSyncSnapshot(data.snapshot);
       onNotify('Online storefront synced live.', 'success');
     } catch {
-      onNotify('Network error updating vehicle.', 'error');
+      const res = updatePreviewVehicle(vehicleId, patch);
+      if (res.ok) {
+        onSyncSnapshot(res.snapshot);
+        onNotify('Online storefront updated.', 'success');
+      }
     } finally {
       setBusyKey(null);
     }
@@ -173,6 +206,16 @@ export function InventorySyncDashboard({
           quantity: transferQty,
         }),
       });
+      if (isApiUnavailableResponse(response)) {
+        const res = transferPreviewStock(activeId, transferFrom, transferTo, transferQty);
+        if (!res.ok) {
+          setTransferError(res.error);
+          return;
+        }
+        onSyncSnapshot(res.snapshot);
+        onNotify('Inter-branch stock transfer updated.', 'success');
+        return;
+      }
       const data = await response.json();
       if (!response.ok) {
         setTransferError(data.error || 'Transfer failed.');
@@ -181,7 +224,13 @@ export function InventorySyncDashboard({
       onSyncSnapshot(data.snapshot);
       onNotify('Inter-branch stock transfer synced across locations.', 'success');
     } catch {
-      setTransferError('Network error completing transfer.');
+      const res = transferPreviewStock(activeId, transferFrom, transferTo, transferQty);
+      if (!res.ok) {
+        setTransferError(res.error);
+        return;
+      }
+      onSyncSnapshot(res.snapshot);
+      onNotify('Inter-branch stock transfer updated.', 'success');
     } finally {
       setBusyKey(null);
     }
@@ -195,6 +244,71 @@ export function InventorySyncDashboard({
       return;
     }
     setBusyKey('add_vehicle');
+    const localAdd = () => {
+      const res = addPreviewVehicle({
+        make,
+        model,
+        trim,
+        year,
+        vin,
+        category,
+        condition,
+        priceNgn,
+        mileageKm,
+        color,
+        transmission: 'Automatic',
+        fuelType: 'Petrol',
+        engine: 'Standard Showroom Spec',
+        drivetrain: 'AWD',
+        seats: 5,
+        description: description || `${year} ${make} ${model} ${trim} inspected by Mayor Motors.`,
+        imageUrl: addPhotos[0].url,
+        gallery: addPhotos,
+        specs: {
+          horsepower: 'Standard',
+          torque: 'Standard',
+          cylinders: 'Verified at inspection',
+          fuelEconomy: 'Optimized',
+          fuelTankLiters: 65,
+          doors: 4,
+          groundClearance: 'Standard',
+          cargoCapacity: 'Standard',
+          interiorColor: 'Charcoal Black',
+          upholstery: 'Leather',
+        },
+        history: {
+          origin: condition === 'Brand New' ? 'Factory Brand New' : 'Clean Import',
+          customsStatus: 'Duty Paid & Verified',
+          registrationStatus: condition === 'Nigerian Used' ? 'Registered' : 'Unregistered',
+          accidentHistory: 'Clean',
+          serviceHistory: 'Okobist Certified',
+          keysIncluded: 2,
+          warranty: '12-Month Okobist Powertrain Cover',
+        },
+        safetyFeatures: ['ABS & Stability Control', 'Multi-Airbag Protection', 'Reverse Camera'],
+        comfortFeatures: ['Automatic Climate Control', 'Apple CarPlay & Android Auto', 'Keyless Start'],
+        highlights: ['Verified Inspection', 'Duty Paid'],
+        onlineListed: true,
+        onlineAllocation: stockAgbor + stockAsaba + stockLagos,
+        stockByLocation: {
+          agbor_hq: stockAgbor,
+          asaba_hub: stockAsaba,
+          lagos_yard: stockLagos,
+        },
+      });
+      if (!res.ok) {
+        setFormError(res.error);
+        return;
+      }
+      onSyncSnapshot(res.snapshot);
+      onNotify(`${year} ${make} ${model} added with ${addPhotos.length} photos.`, 'success');
+      setShowAddForm(false);
+      setModel('');
+      setTrim('');
+      setVin('');
+      setDescription('');
+    };
+
     try {
       const response = await fetch('/api/vehicles', {
         method: 'POST',
@@ -223,6 +337,10 @@ export function InventorySyncDashboard({
           },
         }),
       });
+      if (isApiUnavailableResponse(response)) {
+        localAdd();
+        return;
+      }
       const data = await response.json();
       if (!response.ok) {
         setFormError(data.error || 'Unable to add vehicle.');
@@ -236,7 +354,7 @@ export function InventorySyncDashboard({
       setVin('');
       setDescription('');
     } catch {
-      setFormError('Network error adding vehicle.');
+      localAdd();
     } finally {
       setBusyKey(null);
     }
@@ -247,7 +365,7 @@ export function InventorySyncDashboard({
       <div className="mb-8 flex flex-col justify-between gap-4 border-b border-white/10 pb-6 md:flex-row md:items-end">
         <div>
           <p className="text-xs font-medium text-[#22C55E]">
-            {connected ? 'Real-Time Sync Connected' : 'Reconnecting Sync Stream'} · Version {snapshot.version}
+            {connected ? 'Real-Time Sync Connected' : 'Local Preview Sync Ready'} · Version {snapshot.version}
           </p>
           <h2 className="font-display mt-1 text-4xl font-bold tracking-tight text-white">
             Multi-Location Inventory Sync

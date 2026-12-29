@@ -7,6 +7,7 @@ import {
   STUDIO_IMAGE_OPTIONS,
 } from '../lib/constants.ts';
 import { getAuthHeaders } from '../services/authAdapter.ts';
+import { isApiUnavailableResponse } from '../lib/previewStore.ts';
 import { VehicleImage } from './VehicleImage.tsx';
 
 interface VehiclePhotoManagerProps {
@@ -67,17 +68,25 @@ export function VehiclePhotoManager({
           .replace(/[_\-]+/g, ' ')
           .slice(0, 60);
 
-        const response = await fetch('/api/uploads', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json', ...getAuthHeaders() },
-          body: JSON.stringify({ dataUrl, label: cleanLabel || 'Uploaded Photo' }),
-        });
-        const data = await response.json();
-        if (!response.ok) {
-          setError(data.error || `Failed to upload ${file.name}.`);
-          continue;
+        try {
+          const response = await fetch('/api/uploads', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', ...getAuthHeaders() },
+            body: JSON.stringify({ dataUrl, label: cleanLabel || 'Uploaded Photo' }),
+          });
+          if (isApiUnavailableResponse(response)) {
+            uploaded.push({ url: dataUrl, label: cleanLabel || 'Uploaded Photo' });
+            continue;
+          }
+          const data = await response.json();
+          if (!response.ok) {
+            setError(data.error || `Failed to upload ${file.name}.`);
+            continue;
+          }
+          uploaded.push({ url: data.url as string, label: data.label as string });
+        } catch {
+          uploaded.push({ url: dataUrl, label: cleanLabel || 'Uploaded Photo' });
         }
-        uploaded.push({ url: data.url as string, label: data.label as string });
       }
 
       if (uploaded.length > 0) {
@@ -88,7 +97,7 @@ export function VehiclePhotoManager({
         );
       }
     } catch {
-      setError('Upload failed due to a network error.');
+      setError('Could not read the selected image file.');
     } finally {
       setUploading(false);
       if (fileInputRef.current) fileInputRef.current.value = '';

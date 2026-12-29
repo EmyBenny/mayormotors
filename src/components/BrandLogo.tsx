@@ -34,6 +34,7 @@ export function BrandLogo({ variant = 'blue_green', size = 'sm' }: BrandLogoProp
       <img
         src={src}
         alt={`${COMPANY_INFO.name} official logo`}
+        decoding="async"
         referrerPolicy="no-referrer"
         onError={() => setFailed(true)}
         className="h-full w-full scale-[1.35] object-cover object-center"

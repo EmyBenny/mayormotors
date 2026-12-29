@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { lazy, Suspense, useCallback, useEffect, useMemo, useState } from 'react';
 import {
   ArrowLeft,
   ChevronLeft,
@@ -26,12 +26,24 @@ import {
   getOnlineAvailableUnits,
   getTotalPhysicalStock,
 } from './lib/constants.ts';
+import { isApiUnavailableResponse, loadPreviewSnapshot } from './lib/previewStore.ts';
 import { BrandLogo } from './components/BrandLogo.tsx';
 import { VehicleImage } from './components/VehicleImage.tsx';
-import { VehicleDetailModal } from './components/VehicleDetailModal.tsx';
-import { InventorySyncDashboard } from './components/InventorySyncDashboard.tsx';
-import { CartCheckoutDrawer } from './components/CartCheckoutDrawer.tsx';
-import { OrdersAndVisit } from './components/OrdersAndVisit.tsx';
+
+const VehicleDetailModal = lazy(() =>
+  import('./components/VehicleDetailModal.tsx').then((m) => ({ default: m.VehicleDetailModal })),
+);
+const InventorySyncDashboard = lazy(() =>
+  import('./components/InventorySyncDashboard.tsx').then((m) => ({
+    default: m.InventorySyncDashboard,
+  })),
+);
+const CartCheckoutDrawer = lazy(() =>
+  import('./components/CartCheckoutDrawer.tsx').then((m) => ({ default: m.CartCheckoutDrawer })),
+);
+const OrdersAndVisit = lazy(() =>
+  import('./components/OrdersAndVisit.tsx').then((m) => ({ default: m.OrdersAndVisit })),
+);
 
 const CATEGORIES: ('All' | VehicleCategory)[] = [
   'All',
@@ -112,49 +124,66 @@ export default function App() {
     return () => window.removeEventListener('hashchange', handleHashChange);
   }, []);
 
-  // Real-time Server-Sent Events subscription + initial fetch
+  // Load live backend state with automatic seamless fallback to 30-car preview store (e.g. static Vercel deployment)
   useEffect(() => {
     let active = true;
-    fetch('/api/state')
-      .then((res) => {
-        if (!res.ok) throw new Error('Unable to reach Mayor Motors inventory server');
-        return res.json();
-      })
-      .then((data: StoreSnapshot) => {
-        if (active) {
-          setSnapshot(data);
-          setLoadError(null);
+    const controller = new AbortController();
+    let source: EventSource | null = null;
+
+    const activatePreviewFallback = () => {
+      if (!active) return;
+      setSnapshot((prev) => prev ?? loadPreviewSnapshot());
+      setConnected(false);
+      setLoadError(null);
+    };
+
+    fetch('/api/state', { signal: controller.signal })
+      .then(async (res) => {
+        if (isApiUnavailableResponse(res)) {
+          activatePreviewFallback();
+          return;
         }
+        if (!res.ok) {
+          activatePreviewFallback();
+          return;
+        }
+        const data = (await res.json()) as StoreSnapshot;
+        if (!active) return;
+        setSnapshot(data);
+        setLoadError(null);
+        setConnected(true);
+
+        // Only open SSE when the live backend responded successfully
+        source = new EventSource('/api/events');
+        source.onopen = () => {
+          if (active) setConnected(true);
+        };
+        source.onmessage = (event) => {
+          try {
+            const next = JSON.parse(event.data) as StoreSnapshot;
+            if (active && Array.isArray(next.vehicles)) {
+              setSnapshot(next);
+              setConnected(true);
+              setLoadError(null);
+            }
+          } catch {
+            // Ignore heartbeat or malformed packet
+          }
+        };
+        source.onerror = () => {
+          if (active) setConnected(false);
+        };
       })
       .catch((err) => {
-        if (active) {
-          setLoadError(err instanceof Error ? err.message : 'Unable to load inventory.');
+        if (active && !(err instanceof DOMException && err.name === 'AbortError')) {
+          activatePreviewFallback();
         }
       });
 
-    const source = new EventSource('/api/events');
-    source.onopen = () => {
-      if (active) setConnected(true);
-    };
-    source.onmessage = (event) => {
-      try {
-        const next = JSON.parse(event.data) as StoreSnapshot;
-        if (active && Array.isArray(next.vehicles)) {
-          setSnapshot(next);
-          setConnected(true);
-          setLoadError(null);
-        }
-      } catch {
-        // Ignore heartbeat or malformed packet
-      }
-    };
-    source.onerror = () => {
-      if (active) setConnected(false);
-    };
-
     return () => {
       active = false;
-      source.close();
+      controller.abort();
+      source?.close();
     };
   }, []);
 
@@ -185,6 +214,16 @@ export default function App() {
     }, 12000);
     return () => window.clearInterval(timer);
   }, [activePage, heroVehicles.length, safeHeroIndex]);
+
+  // Preload only the next hero car image in the background for smooth transitions
+  useEffect(() => {
+    if (activePage !== 'storefront' || heroVehicles.length <= 1) return;
+    const nextCar = heroVehicles[(safeHeroIndex + 1) % heroVehicles.length];
+    if (!nextCar?.imageUrl) return;
+    const preloader = new Image();
+    preloader.decoding = 'async';
+    preloader.src = nextCar.imageUrl;
+  }, [activePage, heroVehicles, safeHeroIndex]);
 
   const selectedVehicle = useMemo(
     () => vehicles.find((v) => v.id === selectedVehicleId) ?? null,
@@ -413,7 +452,7 @@ export default function App() {
                   Back to Customer Storefront
                 </button>
                 <p className="mt-2 text-xs text-[#22C55E]">
-                  {COMPANY_INFO.name} Operations Portal · {connected ? 'Live Sync Active' : 'Reconnecting'}
+                  {COMPANY_INFO.name} Operations Portal · {connected ? 'Live Sync Active' : 'Local Preview Sync Ready'}
                 </p>
               </div>
               <div className="flex items-center gap-3">
@@ -454,13 +493,21 @@ export default function App() {
               <div className="h-80 animate-pulse rounded-xl border border-white/10 bg-[#0E1014]" />
             </div>
           ) : (
-            <InventorySyncDashboard
-              snapshot={snapshot}
-              currency={currency}
-              connected={connected}
-              onSyncSnapshot={setSnapshot}
-              onNotify={notify}
-            />
+            <Suspense
+              fallback={
+                <div className="mx-auto max-w-7xl px-6 py-16">
+                  <div className="h-80 animate-pulse rounded-xl border border-white/10 bg-[#0E1014]" />
+                </div>
+              }
+            >
+              <InventorySyncDashboard
+                snapshot={snapshot}
+                currency={currency}
+                connected={connected}
+                onSyncSnapshot={setSnapshot}
+                onNotify={notify}
+              />
+            </Suspense>
           )}
         </main>
       ) : (
@@ -469,21 +516,31 @@ export default function App() {
           {/* Hero Showroom Section — Single-Car Bright Crossfade Slideshow (12s interval) */}
           <section id="showroom" className="relative overflow-hidden border-b border-white/10">
             <div className="relative min-h-[600px] w-full bg-[#0A0C10]">
-              {heroVehicles.map((car, idx) => (
-                <div
-                  key={car.id}
-                  aria-hidden={idx !== safeHeroIndex}
-                  className={`absolute inset-0 transition-opacity duration-1000 ease-in-out ${
-                    idx === safeHeroIndex ? 'opacity-100' : 'pointer-events-none opacity-0'
-                  }`}
-                >
-                  <VehicleImage
-                    src={car.imageUrl}
-                    alt={`${car.year} ${car.make} ${car.model}`}
-                    className="h-full w-full object-cover object-center brightness-[1.12] contrast-[1.03]"
-                  />
-                </div>
-              ))}
+              {heroVehicles.map((car, idx) => {
+                const isActive = idx === safeHeroIndex;
+                const isPrev =
+                  heroVehicles.length > 1 &&
+                  idx === (safeHeroIndex - 1 + heroVehicles.length) % heroVehicles.length;
+                if (!isActive && !isPrev) return null;
+                return (
+                  <div
+                    key={car.id}
+                    aria-hidden={!isActive}
+                    className={`absolute inset-0 will-change-opacity transition-opacity duration-1000 ease-in-out ${
+                      isActive ? 'opacity-100' : 'pointer-events-none opacity-0'
+                    }`}
+                  >
+                    <VehicleImage
+                      src={car.imageUrl}
+                      alt={`${car.year} ${car.make} ${car.model}`}
+                      loading={isActive ? 'eager' : 'lazy'}
+                      decoding="async"
+                      fetchPriority={isActive && safeHeroIndex === 0 ? 'high' : 'auto'}
+                      className="h-full w-full object-cover object-center brightness-[1.12] contrast-[1.03]"
+                    />
+                  </div>
+                );
+              })}
 
               {/* Subtle localized scrims: bright showcase car, crisp legible headline */}
               <div className="absolute inset-0 bg-gradient-to-r from-[#060608]/75 via-[#060608]/25 to-transparent" />
@@ -562,22 +619,42 @@ export default function App() {
                           {formatMoney(activeHeroCar.priceNgn, currency)}
                         </p>
                       </button>
-                      <div className="flex items-center gap-1.5" role="tablist" aria-label="Featured vehicles">
-                        {heroVehicles.map((car, idx) => (
-                          <button
-                            key={car.id}
-                            type="button"
-                            role="tab"
-                            aria-selected={idx === safeHeroIndex}
-                            aria-label={`Show ${car.make} ${car.model}`}
-                            onClick={() => setHeroSlideIndex(idx)}
-                            className={`h-1.5 rounded-full transition-all duration-300 ${
-                              idx === safeHeroIndex
-                                ? 'w-7 bg-[#DC2626]'
-                                : 'w-2.5 bg-white/45 hover:bg-white/75'
-                            }`}
+                      <div className="flex w-full max-w-[260px] flex-col gap-2 lg:items-end">
+                        <div className="h-1.5 w-full overflow-hidden rounded-full bg-white/20">
+                          <div
+                            className="h-full rounded-full bg-[#DC2626] transition-all duration-500"
+                            style={{
+                              width: `${((safeHeroIndex + 1) / heroVehicles.length) * 100}%`,
+                            }}
                           />
-                        ))}
+                        </div>
+                        <div className="flex items-center gap-1.5" role="tablist" aria-label="Featured vehicles">
+                          <button
+                            type="button"
+                            onClick={() =>
+                              setHeroSlideIndex(
+                                (prev) => (prev - 1 + heroVehicles.length) % heroVehicles.length,
+                              )
+                            }
+                            aria-label="Previous hero vehicle"
+                            className="rounded border border-white/20 bg-black/40 px-2 py-0.5 text-[11px] text-white hover:bg-black/70"
+                          >
+                            Prev
+                          </button>
+                          <span className="font-mono text-[11px] tabular-nums text-zinc-200">
+                            {safeHeroIndex + 1} / {heroVehicles.length}
+                          </span>
+                          <button
+                            type="button"
+                            onClick={() =>
+                              setHeroSlideIndex((prev) => (prev + 1) % heroVehicles.length)
+                            }
+                            aria-label="Next hero vehicle"
+                            className="rounded border border-white/20 bg-black/40 px-2 py-0.5 text-[11px] text-white hover:bg-black/70"
+                          >
+                            Next
+                          </button>
+                        </div>
                       </div>
                     </div>
                   )}
@@ -847,14 +924,22 @@ export default function App() {
 
           {/* Orders Tracker & Visit Agbor Section */}
           {snapshot && (
-            <div className="border-t border-white/10 bg-[#08090C]">
-              <OrdersAndVisit
-                snapshot={snapshot}
-                currency={currency}
-                inspectionPreset={inspectionPreset}
-                onSyncSnapshot={setSnapshot}
-                onNotify={notify}
-              />
+            <div className="border-t border-white/10 bg-[#08090C] [content-visibility:auto] [contain-intrinsic-size:auto_700px]">
+              <Suspense
+                fallback={
+                  <div className="mx-auto max-w-7xl px-6 py-16">
+                    <div className="h-64 animate-pulse rounded-xl border border-white/10 bg-[#0E1014]" />
+                  </div>
+                }
+              >
+                <OrdersAndVisit
+                  snapshot={snapshot}
+                  currency={currency}
+                  inspectionPreset={inspectionPreset}
+                  onSyncSnapshot={setSnapshot}
+                  onNotify={notify}
+                />
+              </Suspense>
             </div>
           )}
         </main>
@@ -894,32 +979,40 @@ export default function App() {
         </div>
       </footer>
 
-      {/* Modals & Drawers */}
-      <VehicleDetailModal
-        vehicle={selectedVehicle}
-        locations={locations}
-        currency={currency}
-        onClose={() => setSelectedVehicleId(null)}
-        onAddToCart={handleAddToCart}
-        onBookInspection={(vehicle, locationId) => {
-          setInspectionPreset({ vehicle, locationId });
-          openStorefrontSection('visit');
-        }}
-      />
+      {/* Modals & Drawers — loaded on demand */}
+      {selectedVehicle && (
+        <Suspense fallback={null}>
+          <VehicleDetailModal
+            vehicle={selectedVehicle}
+            locations={locations}
+            currency={currency}
+            onClose={() => setSelectedVehicleId(null)}
+            onAddToCart={handleAddToCart}
+            onBookInspection={(vehicle, locationId) => {
+              setInspectionPreset({ vehicle, locationId });
+              openStorefrontSection('visit');
+            }}
+          />
+        </Suspense>
+      )}
 
-      <CartCheckoutDrawer
-        open={cartOpen}
-        cart={cart}
-        vehicles={vehicles}
-        currency={currency}
-        paymentGatewayLabel={
-          snapshot?.paymentGatewayMode.label ?? 'Verified Sandbox Checkout'
-        }
-        onClose={() => setCartOpen(false)}
-        onRemoveItem={handleRemoveCartItem}
-        onTogglePurchaseType={handleTogglePurchaseType}
-        onOrderCompleted={handleOrderCompleted}
-      />
+      {cartOpen && (
+        <Suspense fallback={null}>
+          <CartCheckoutDrawer
+            open={cartOpen}
+            cart={cart}
+            vehicles={vehicles}
+            currency={currency}
+            paymentGatewayLabel={
+              snapshot?.paymentGatewayMode.label ?? 'Verified Sandbox Checkout'
+            }
+            onClose={() => setCartOpen(false)}
+            onRemoveItem={handleRemoveCartItem}
+            onTogglePurchaseType={handleTogglePurchaseType}
+            onOrderCompleted={handleOrderCompleted}
+          />
+        </Suspense>
+      )}
 
       {/* Toast Notification */}
       {toast && (

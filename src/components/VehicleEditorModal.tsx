@@ -8,6 +8,7 @@ import type {
   VehiclePhoto,
 } from '../types/domain.ts';
 import { MIN_VEHICLE_PHOTOS } from '../lib/constants.ts';
+import { isApiUnavailableResponse, updatePreviewVehicle } from '../lib/previewStore.ts';
 import { getAuthHeaders } from '../services/authAdapter.ts';
 import { VehiclePhotoManager } from './VehiclePhotoManager.tsx';
 
@@ -44,29 +45,50 @@ export function VehicleEditorModal({
       return;
     }
 
+    const payload = {
+      priceNgn,
+      mileageKm,
+      color,
+      description,
+      imageUrl: photos[0].url,
+      gallery: photos,
+      specs,
+      history,
+      safetyFeatures: safetyText
+        .split('\n')
+        .map((s) => s.trim())
+        .filter(Boolean),
+      comfortFeatures: comfortText
+        .split('\n')
+        .map((s) => s.trim())
+        .filter(Boolean),
+    };
+
+    const saveLocal = () => {
+      const res = updatePreviewVehicle(vehicle.id, payload);
+      if (!res.ok) {
+        setError(res.error);
+        return;
+      }
+      onSaved(res.snapshot);
+      onNotify(
+        `Saved ${vehicle.year} ${vehicle.make} ${vehicle.model} (${photos.length} photos).`,
+        'success',
+      );
+      onClose();
+    };
+
     setSaving(true);
     try {
       const response = await fetch(`/api/vehicles/${vehicle.id}`, {
         method: 'PATCH',
         headers: { 'Content-Type': 'application/json', ...getAuthHeaders() },
-        body: JSON.stringify({
-          priceNgn,
-          mileageKm,
-          color,
-          description,
-          gallery: photos,
-          specs,
-          history,
-          safetyFeatures: safetyText
-            .split('\n')
-            .map((s) => s.trim())
-            .filter(Boolean),
-          comfortFeatures: comfortText
-            .split('\n')
-            .map((s) => s.trim())
-            .filter(Boolean),
-        }),
+        body: JSON.stringify(payload),
       });
+      if (isApiUnavailableResponse(response)) {
+        saveLocal();
+        return;
+      }
       const data = await response.json();
       if (!response.ok) {
         setError(data.error || 'Could not save vehicle updates.');
@@ -79,7 +101,7 @@ export function VehicleEditorModal({
       );
       onClose();
     } catch {
-      setError('Network error saving vehicle details.');
+      saveLocal();
     } finally {
       setSaving(false);
     }

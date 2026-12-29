@@ -132,6 +132,8 @@ export function VehicleDetailModal({
                 <VehicleImage
                   src={activePhoto.url}
                   alt={activePhoto.label}
+                  loading="eager"
+                  fetchPriority="high"
                   className="aspect-[4/3] w-full object-cover"
                 />
                 {gallery.length > 1 && (

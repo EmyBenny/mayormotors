@@ -39,7 +39,10 @@ app.disable('x-powered-by');
 // Specific higher body limit only for validated image uploads
 app.use('/api/uploads', express.json({ limit: '8mb' }));
 app.use(express.json({ limit: '1mb' }));
-app.use('/uploads', express.static(UPLOADS_DIR, { index: false, fallthrough: true }));
+app.use(
+  '/uploads',
+  express.static(UPLOADS_DIR, { index: false, fallthrough: true, maxAge: '7d' }),
+);
 
 // Minimal security headers compatible with embedded preview iframe
 app.use((_req, res, next) => {
@@ -895,9 +898,21 @@ async function startServer() {
     });
     app.use(vite.middlewares);
   } else if (fs.existsSync(distDir)) {
-    app.use(express.static(distDir));
-    app.use('/assets', express.static(path.resolve(process.cwd(), 'public/assets')));
+    app.use(
+      '/assets',
+      express.static(path.join(distDir, 'assets'), { maxAge: '1y', immutable: true }),
+    );
+    app.use(
+      '/src/assets',
+      express.static(path.join(distDir, 'src/assets'), { maxAge: '7d' }),
+    );
+    app.use(express.static(distDir, { maxAge: '1h' }));
+    app.use(
+      '/assets',
+      express.static(path.resolve(process.cwd(), 'public/assets'), { maxAge: '7d' }),
+    );
     app.get('*', (_req, res) => {
+      res.setHeader('Cache-Control', 'no-cache');
       res.sendFile(path.join(distDir, 'index.html'));
     });
   }

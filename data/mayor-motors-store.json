@@ -1,0 +1,3318 @@
+{
+  "version": 2,
+  "lastSyncedAt": "2026-12-29T11:48:13.534Z",
+  "vehicles": [
+    {
+      "id": "veh_s500_2023",
+      "stockCode": "MM-AGB-001",
+      "vin": "W1K6G7GB5PA184920",
+      "make": "Mercedes-Benz",
+      "model": "S-Class",
+      "trim": "S 500 4MATIC Executive",
+      "year": 2023,
+      "category": "Luxury",
+      "condition": "Foreign Used",
+      "status": "Available",
+      "priceNgn": 148000000,
+      "priceUsd": 95484,
+      "color": "Obsidian Black",
+      "colorHex": "#111318",
+      "mileageKm": 18400,
+      "transmission": "Automatic",
+      "fuelType": "Petrol",
+      "engine": "3.0L Inline-6 Turbo Mild Hybrid",
+      "drivetrain": "AWD",
+      "seats": 5,
+      "imageUrl": "/src/assets/images/hero_mayor_showroom_1798531801834.jpg",
+      "featured": true,
+      "onlineListed": true,
+      "onlineAllocation": 2,
+      "reservedUnits": 0,
+      "stockByLocation": {
+        "agbor_hq": 1,
+        "asaba_hub": 0,
+        "lagos_yard": 1
+      },
+      "highlights": [
+        "Executive Rear Lounge Package",
+        "Burmester 4D Surround Audio",
+        "Customs Duty Fully Paid",
+        "Full 150-Point Okobist Inspection"
+      ],
+      "updatedAt": "2026-12-29T11:47:09.968Z",
+      "gallery": [
+        {
+          "url": "/src/assets/images/hero_mayor_showroom_1798531801834.jpg",
+          "label": "Exterior Front 3/4 View"
+        },
+        {
+          "url": "/src/assets/images/car_rear_three_quarter_1798545668422.jpg",
+          "label": "Rear Quarter & LED Taillights"
+        },
+        {
+          "url": "/src/assets/images/car_interior_cockpit_1798545667697.jpg",
+          "label": "Driver Cockpit & Digital Cluster"
+        },
+        {
+          "url": "/src/assets/images/car_interior_rear_cabin_1798545668485.jpg",
+          "label": "Rear Passenger Cabin & Roof"
+        },
+        {
+          "url": "/src/assets/images/car_engine_bay_detail_1798545669523.jpg",
+          "label": "Inspected Engine Bay"
+        },
+        {
+          "url": "/src/assets/images/car_wheel_brake_detail_1798545670090.jpg",
+          "label": "Alloy Wheel & Braking Assembly"
+        }
+      ],
+      "description": "Flagship Obsidian Black Mercedes-Benz S 500 4MATIC Executive imported clean with full customs duty clearance. Finished with executive rear lounge seating, Burmester 4D surround audio, panoramic glass roof, and verified service documentation ready for immediate pickup at Agbor HQ.",
+      "specs": {
+        "horsepower": "429 hp @ 5,500 rpm",
+        "torque": "521 Nm @ 1,800 rpm",
+        "cylinders": "Inline-6 Turbo Mild Hybrid",
+        "fuelEconomy": "9.8 L / 100 km combined",
+        "fuelTankLiters": 76,
+        "doors": 4,
+        "groundClearance": "132 mm (AirMatic adjustable)",
+        "cargoCapacity": "550 Liters",
+        "interiorColor": "Anthracite Nappa Black",
+        "upholstery": "Diamond-Quilted Nappa Leather"
+      },
+      "history": {
+        "origin": "Germany / US Clean Title Import",
+        "customsStatus": "Duty Fully Paid (C-Number Verified)",
+        "registrationStatus": "Unregistered Foreign Used (Tokunbo)",
+        "accidentHistory": "Clean — Zero Accidents Reported",
+        "serviceHistory": "Full Dealer Maintenance Records",
+        "keysIncluded": 2,
+        "warranty": "12-Month Okobist Powertrain Cover"
+      },
+      "safetyFeatures": [
+        "360° Active Surround Camera & Park Assist",
+        "Adaptive Cruise Control with Lane Keep",
+        "Blind Spot & Rear Cross-Traffic Alert",
+        "9 Airbags with Pre-Safe Impulse Side",
+        "Night View Assist & LED Digital Light",
+        "ABS, EBD & Active Brake Assist"
+      ],
+      "comfortFeatures": [
+        "Burmester 4D High-End Surround Audio",
+        "Heated, Ventilated & Massage Front/Rear Seats",
+        "Quad-Zone Automatic Climate Control",
+        "Executive Rear Footrest & Folding Table",
+        "Soft-Close Doors & Power Trunk",
+        "Wireless Apple CarPlay & Android Auto"
+      ]
+    },
+    {
+      "id": "veh_camry_2024",
+      "stockCode": "MM-AGB-002",
+      "vin": "4T1K61AK6RU209412",
+      "make": "Toyota",
+      "model": "Camry",
+      "trim": "XSE Sport V6",
+      "year": 2024,
+      "category": "Sedan",
+      "condition": "Brand New",
+      "status": "Available",
+      "priceNgn": 46500000,
+      "priceUsd": 30000,
+      "color": "Supersonic Red",
+      "colorHex": "#DC2626",
+      "mileageKm": 120,
+      "transmission": "Automatic",
+      "fuelType": "Petrol",
+      "engine": "3.5L V6 DOHC 24-Valve",
+      "drivetrain": "FWD",
+      "seats": 5,
+      "imageUrl": "/src/assets/images/car_camry_red_1798531803442.jpg",
+      "featured": true,
+      "onlineListed": true,
+      "onlineAllocation": 3,
+      "reservedUnits": 0,
+      "stockByLocation": {
+        "agbor_hq": 2,
+        "asaba_hub": 0,
+        "lagos_yard": 1
+      },
+      "highlights": [
+        "Panoramic Glass Roof",
+        "Red/Black Two-Tone Exterior",
+        "Apple CarPlay & Android Auto",
+        "3-Year Mayor Motors Powertrain Support"
+      ],
+      "updatedAt": "2026-12-29T11:48:13.534Z",
+      "gallery": [
+        {
+          "url": "/src/assets/images/car_camry_red_1798531803442.jpg",
+          "label": "Exterior Front 3/4 View"
+        },
+        {
+          "url": "/src/assets/images/car_rear_three_quarter_1798545668422.jpg",
+          "label": "Rear Quarter & LED Taillights"
+        },
+        {
+          "url": "/src/assets/images/car_interior_cockpit_1798545667697.jpg",
+          "label": "Driver Cockpit & Digital Cluster"
+        },
+        {
+          "url": "/src/assets/images/car_interior_rear_cabin_1798545668485.jpg",
+          "label": "Rear Passenger Cabin & Roof"
+        },
+        {
+          "url": "/src/assets/images/car_engine_bay_detail_1798545669523.jpg",
+          "label": "Inspected Engine Bay"
+        },
+        {
+          "url": "/src/assets/images/car_wheel_brake_detail_1798545670090.jpg",
+          "label": "Alloy Wheel & Braking Assembly"
+        }
+      ],
+      "description": "Brand new 2024 Toyota Camry XSE V6 dressed in Supersonic Red with contrasting black roof. Delivers sharp athletic handling, effortless V6 power, panoramic glass roof, and rock-solid Toyota reliability suited for both executive daily commuting and highway travel.",
+      "specs": {
+        "horsepower": "301 hp @ 6,600 rpm",
+        "torque": "362 Nm @ 4,700 rpm",
+        "cylinders": "3.5L V6 DOHC 24-Valve",
+        "fuelEconomy": "8.7 L / 100 km combined",
+        "fuelTankLiters": 60,
+        "doors": 4,
+        "groundClearance": "145 mm",
+        "cargoCapacity": "428 Liters",
+        "interiorColor": "Charcoal Black with Red Stitch",
+        "upholstery": "Perforated Sport Leather"
+      },
+      "history": {
+        "origin": "Factory Brand New Allocation",
+        "customsStatus": "Full Port Duty Cleared",
+        "registrationStatus": "First Registration Ready",
+        "accidentHistory": "Zero Mileage · Factory New",
+        "serviceHistory": "Pre-Delivery Okobist Certified",
+        "keysIncluded": 2,
+        "warranty": "36-Month Mayor Motors Support"
+      },
+      "safetyFeatures": [
+        "Toyota Safety Sense 2.5+ Suite",
+        "Pre-Collision Braking & Pedestrian Detect",
+        "Lane Tracing & Road Sign Assist",
+        "10 Airbags & Electronic Stability Control",
+        "Blind Spot Monitor & Backup Camera"
+      ],
+      "comfortFeatures": [
+        "Panoramic Glass Moonroof",
+        "Dual-Zone Climate with Rear Vents",
+        "9-Inch Touchscreen with CarPlay/Android Auto",
+        "Wireless Smartphone Charging Pad",
+        "Smart Key Entry & Push-Button Start",
+        "Heated Power Sport Front Seats"
+      ]
+    },
+    {
+      "id": "veh_highlander_2023",
+      "stockCode": "MM-AGB-003",
+      "vin": "5TDGZRBH4PS312805",
+      "make": "Toyota",
+      "model": "Highlander",
+      "trim": "Limited AWD 7-Seater",
+      "year": 2023,
+      "category": "SUV",
+      "condition": "Foreign Used",
+      "status": "Available",
+      "priceNgn": 68500000,
+      "priceUsd": 44194,
+      "color": "Wind Chill Pearl White",
+      "colorHex": "#F1F5F9",
+      "mileageKm": 24600,
+      "transmission": "Automatic",
+      "fuelType": "Petrol",
+      "engine": "2.4L Turbocharged I4",
+      "drivetrain": "AWD",
+      "seats": 7,
+      "imageUrl": "/src/assets/images/car_highlander_white_1798531803780.jpg",
+      "featured": true,
+      "onlineListed": true,
+      "onlineAllocation": 3,
+      "reservedUnits": 0,
+      "stockByLocation": {
+        "agbor_hq": 2,
+        "asaba_hub": 1,
+        "lagos_yard": 0
+      },
+      "highlights": [
+        "3-Row Family Leather Cabin",
+        "Hands-Free Power Tailgate",
+        "360-Degree Surround Camera",
+        "Verified Accident-Free CARFAX"
+      ],
+      "updatedAt": "2026-12-29T11:47:09.968Z",
+      "gallery": [
+        {
+          "url": "/src/assets/images/car_highlander_white_1798531803780.jpg",
+          "label": "Exterior Front 3/4 View"
+        },
+        {
+          "url": "/src/assets/images/car_rear_three_quarter_1798545668422.jpg",
+          "label": "Rear Quarter & LED Taillights"
+        },
+        {
+          "url": "/src/assets/images/car_interior_cockpit_1798545667697.jpg",
+          "label": "Driver Cockpit & Digital Cluster"
+        },
+        {
+          "url": "/src/assets/images/car_interior_rear_cabin_1798545668485.jpg",
+          "label": "Rear Passenger Cabin & Roof"
+        },
+        {
+          "url": "/src/assets/images/car_engine_bay_detail_1798545669523.jpg",
+          "label": "Inspected Engine Bay"
+        },
+        {
+          "url": "/src/assets/images/car_wheel_brake_detail_1798545670090.jpg",
+          "label": "Alloy Wheel & Braking Assembly"
+        }
+      ],
+      "description": "Pearl white 2023 Toyota Highlander Limited AWD 7-seater combining family space with modern turbocharged efficiency. Features captain/bench three-row comfort, surround-view camera, hands-free power tailgate, and spotless verified import papers.",
+      "specs": {
+        "horsepower": "265 hp @ 6,000 rpm",
+        "torque": "420 Nm @ 1,700 rpm",
+        "cylinders": "2.4L Turbo Inline-4",
+        "fuelEconomy": "9.8 L / 100 km combined",
+        "fuelTankLiters": 68,
+        "doors": 5,
+        "groundClearance": "203 mm",
+        "cargoCapacity": "453 – 2,387 Liters (seats folded)",
+        "interiorColor": "Graphite Black",
+        "upholstery": "SofTex / Perforated Leather"
+      },
+      "history": {
+        "origin": "North America Clean Title Import",
+        "customsStatus": "Duty Fully Paid",
+        "registrationStatus": "Tokunbo · First Reg Ready",
+        "accidentHistory": "Clean CARFAX — No Accidents",
+        "serviceHistory": "Verified Routine Oil & Filter Logs",
+        "keysIncluded": 2,
+        "warranty": "12-Month Okobist Powertrain Cover"
+      },
+      "safetyFeatures": [
+        "360° Bird’s-Eye Parking Camera",
+        "Rear Cross-Traffic Auto Braking",
+        "Full-Speed Radar Cruise Control",
+        "8 Airbags across 3 Seating Rows",
+        "Tire Pressure Monitoring System"
+      ],
+      "comfortFeatures": [
+        "Tri-Zone Automatic Climate Control",
+        "Hands-Free Power Tailgate",
+        "JBL 11-Speaker Premium Audio",
+        "12.3-Inch Multimedia Display",
+        "Ventilated Front Seats & Sunroof",
+        "Rear Door Sunshades"
+      ]
+    },
+    {
+      "id": "veh_lexus_is350_2023",
+      "stockCode": "MM-ASB-004",
+      "vin": "JTHGZ1B23P5072418",
+      "make": "Lexus",
+      "model": "IS 350",
+      "trim": "F Sport Performance",
+      "year": 2023,
+      "category": "Luxury",
+      "condition": "Foreign Used",
+      "status": "Available",
+      "priceNgn": 54000000,
+      "priceUsd": 34839,
+      "color": "Ultrasonic Cobalt Blue",
+      "colorHex": "#2563EB",
+      "mileageKm": 19200,
+      "transmission": "Automatic",
+      "fuelType": "Petrol",
+      "engine": "3.5L Naturally Aspirated V6",
+      "drivetrain": "RWD",
+      "seats": 5,
+      "imageUrl": "/src/assets/images/car_lexus_blue_1798531804170.jpg",
+      "featured": true,
+      "onlineListed": true,
+      "onlineAllocation": 2,
+      "reservedUnits": 0,
+      "stockByLocation": {
+        "agbor_hq": 1,
+        "asaba_hub": 1,
+        "lagos_yard": 0
+      },
+      "highlights": [
+        "F Sport Tuned Adaptive Suspension",
+        "Mark Levinson Premium Audio",
+        "Ventilated Leather Sport Seats",
+        "Fresh Lagos Port Clearance"
+      ],
+      "updatedAt": "2026-12-29T11:47:09.968Z",
+      "gallery": [
+        {
+          "url": "/src/assets/images/car_lexus_blue_1798531804170.jpg",
+          "label": "Exterior Front 3/4 View"
+        },
+        {
+          "url": "/src/assets/images/car_rear_three_quarter_1798545668422.jpg",
+          "label": "Rear Quarter & LED Taillights"
+        },
+        {
+          "url": "/src/assets/images/car_interior_cockpit_1798545667697.jpg",
+          "label": "Driver Cockpit & Digital Cluster"
+        },
+        {
+          "url": "/src/assets/images/car_interior_rear_cabin_1798545668485.jpg",
+          "label": "Rear Passenger Cabin & Roof"
+        },
+        {
+          "url": "/src/assets/images/car_engine_bay_detail_1798545669523.jpg",
+          "label": "Inspected Engine Bay"
+        },
+        {
+          "url": "/src/assets/images/car_wheel_brake_detail_1798545670090.jpg",
+          "label": "Alloy Wheel & Braking Assembly"
+        }
+      ],
+      "description": "Metallic Cobalt Blue 2023 Lexus IS 350 F Sport engineered for responsive rear-wheel-drive balance and unmistakable street presence. Comes equipped with Mark Levinson audio, adaptive variable suspension, and fresh Lagos port clearance.",
+      "specs": {
+        "horsepower": "311 hp @ 6,600 rpm",
+        "torque": "380 Nm @ 4,800 rpm",
+        "cylinders": "3.5L Naturally Aspirated V6",
+        "fuelEconomy": "10.2 L / 100 km combined",
+        "fuelTankLiters": 66,
+        "doors": 4,
+        "groundClearance": "140 mm",
+        "cargoCapacity": "306 Liters",
+        "interiorColor": "Obsidian Black F Sport",
+        "upholstery": "NuLuxe Sport Bolstered Leather"
+      },
+      "history": {
+        "origin": "Japan / US Clean Title Import",
+        "customsStatus": "Lagos Port Duty Verified",
+        "registrationStatus": "Tokunbo · Ready to Register",
+        "accidentHistory": "Clean — Zero Structural Issues",
+        "serviceHistory": "Complete Lexus Dealer Logs",
+        "keysIncluded": 2,
+        "warranty": "12-Month Engine & Gearbox Support"
+      },
+      "safetyFeatures": [
+        "Lexus Safety System+ 2.5",
+        "Adaptive High-Beam Triple LED Lamps",
+        "Lane Departure Alert with Steering Assist",
+        "10 Airbags & Traction Control",
+        "Front & Rear Parking Sonar"
+      ],
+      "comfortFeatures": [
+        "Mark Levinson 17-Speaker Surround Audio",
+        "F Sport Sliding Digital Gauge Cluster",
+        "Heated & Ventilated Front Seats",
+        "Dual-Zone Automatic AC",
+        "Power Tilt/Slide Moonroof",
+        "Paddle Shifters & Drive Mode Select"
+      ]
+    },
+    {
+      "id": "veh_gle450_2022",
+      "stockCode": "MM-LGS-005",
+      "vin": "4JGFB5KB6NA648103",
+      "make": "Mercedes-Benz",
+      "model": "GLE 450",
+      "trim": "AMG Line 4MATIC",
+      "year": 2022,
+      "category": "SUV",
+      "condition": "Foreign Used",
+      "status": "Available",
+      "priceNgn": 92000000,
+      "priceUsd": 59355,
+      "color": "Jet Black Metallic",
+      "colorHex": "#18181B",
+      "mileageKm": 31800,
+      "transmission": "Automatic",
+      "fuelType": "Hybrid",
+      "engine": "3.0L EQ Boost Inline-6",
+      "drivetrain": "AWD",
+      "seats": 5,
+      "imageUrl": "/src/assets/images/car_mercedes_black_1798531804254.jpg",
+      "featured": false,
+      "onlineListed": true,
+      "onlineAllocation": 2,
+      "reservedUnits": 0,
+      "stockByLocation": {
+        "agbor_hq": 1,
+        "asaba_hub": 0,
+        "lagos_yard": 1
+      },
+      "highlights": [
+        "AMG Exterior Styling Pack",
+        "Dual 12.3-Inch MBUX Cockpit",
+        "AirMatic Adaptive Air Suspension",
+        "Ready for Same-Day Inspection"
+      ],
+      "updatedAt": "2026-12-29T11:47:09.968Z",
+      "gallery": [
+        {
+          "url": "/src/assets/images/car_mercedes_black_1798531804254.jpg",
+          "label": "Exterior Front 3/4 View"
+        },
+        {
+          "url": "/src/assets/images/car_rear_three_quarter_1798545668422.jpg",
+          "label": "Rear Quarter & LED Taillights"
+        },
+        {
+          "url": "/src/assets/images/car_interior_cockpit_1798545667697.jpg",
+          "label": "Driver Cockpit & Digital Cluster"
+        },
+        {
+          "url": "/src/assets/images/car_interior_rear_cabin_1798545668485.jpg",
+          "label": "Rear Passenger Cabin & Roof"
+        },
+        {
+          "url": "/src/assets/images/car_engine_bay_detail_1798545669523.jpg",
+          "label": "Inspected Engine Bay"
+        },
+        {
+          "url": "/src/assets/images/car_wheel_brake_detail_1798545670090.jpg",
+          "label": "Alloy Wheel & Braking Assembly"
+        }
+      ],
+      "description": "Obsidian Black 2022 Mercedes-Benz GLE 450 AMG Line 4MATIC combining effortless EQ Boost mild-hybrid torque, airy dual-row SUV comfort, dual 12.3-inch MBUX displays, and AirMatic ride height control ideal for Nigerian expressways and rough corridors.",
+      "specs": {
+        "horsepower": "362 hp + 21 hp EQ Boost",
+        "torque": "500 Nm @ 1,600 rpm",
+        "cylinders": "3.0L Inline-6 Mild Hybrid",
+        "fuelEconomy": "10.7 L / 100 km combined",
+        "fuelTankLiters": 85,
+        "doors": 5,
+        "groundClearance": "200 – 255 mm (AirMatic)",
+        "cargoCapacity": "630 – 2,055 Liters",
+        "interiorColor": "AMG Black Leather",
+        "upholstery": "MB-Tex / Genuine Leather"
+      },
+      "history": {
+        "origin": "Clean US Title Import",
+        "customsStatus": "Customs Duty Fully Paid",
+        "registrationStatus": "Tokunbo · Ready for Plates",
+        "accidentHistory": "Clean — Inspected Accident-Free",
+        "serviceHistory": "Mercedes Digital Service Sheet",
+        "keysIncluded": 2,
+        "warranty": "12-Month Okobist Support"
+      },
+      "safetyFeatures": [
+        "Active Brake Assist & Attention Assist",
+        "Surround View 360° Camera",
+        "Blind Spot & Exit Warning",
+        "Electronic 4MATIC Stability Control",
+        "ISOFIX Child Seat Anchors"
+      ],
+      "comfortFeatures": [
+        "Dual 12.3-Inch MBUX Widescreen Cockpit",
+        "64-Color Ambient Cabin Lighting",
+        "Panoramic Sliding Glass Sunroof",
+        "Burmester Surround Sound",
+        "Power Liftgate & Memory Seats",
+        "Wireless Charging & CarPlay"
+      ]
+    },
+    {
+      "id": "veh_hilux_2024",
+      "stockCode": "MM-AGB-006",
+      "vin": "MR0KA3CD801592041",
+      "make": "Toyota",
+      "model": "Hilux",
+      "trim": "Adventure Double Cab 4WD",
+      "year": 2024,
+      "category": "Pickup & Truck",
+      "condition": "Brand New",
+      "status": "Available",
+      "priceNgn": 64500000,
+      "priceUsd": 41613,
+      "color": "Forest Emerald Green",
+      "colorHex": "#16A34A",
+      "mileageKm": 85,
+      "transmission": "Automatic",
+      "fuelType": "Diesel",
+      "engine": "2.8L D-4D Turbo Diesel",
+      "drivetrain": "4WD",
+      "seats": 5,
+      "imageUrl": "/src/assets/images/car_hilux_green_1798531805452.jpg",
+      "featured": true,
+      "onlineListed": true,
+      "onlineAllocation": 3,
+      "reservedUnits": 0,
+      "stockByLocation": {
+        "agbor_hq": 1,
+        "asaba_hub": 1,
+        "lagos_yard": 2
+      },
+      "highlights": [
+        "Heavy-Duty Off-Road Diff Lock",
+        "Built for Fleet & Site Operations",
+        "Factory Tow Hitch & Bed Liner",
+        "Eligible for Corporate Fleet Finance"
+      ],
+      "updatedAt": "2026-12-29T11:47:09.968Z",
+      "gallery": [
+        {
+          "url": "/src/assets/images/car_hilux_green_1798531805452.jpg",
+          "label": "Exterior Front 3/4 View"
+        },
+        {
+          "url": "/src/assets/images/car_rear_three_quarter_1798545668422.jpg",
+          "label": "Rear Quarter & LED Taillights"
+        },
+        {
+          "url": "/src/assets/images/car_interior_cockpit_1798545667697.jpg",
+          "label": "Driver Cockpit & Digital Cluster"
+        },
+        {
+          "url": "/src/assets/images/car_interior_rear_cabin_1798545668485.jpg",
+          "label": "Rear Passenger Cabin & Roof"
+        },
+        {
+          "url": "/src/assets/images/car_engine_bay_detail_1798545669523.jpg",
+          "label": "Inspected Engine Bay"
+        },
+        {
+          "url": "/src/assets/images/car_wheel_brake_detail_1798545670090.jpg",
+          "label": "Alloy Wheel & Braking Assembly"
+        }
+      ],
+      "description": "Brand new 2024 Toyota Hilux Adventure Double Cab 4WD finished in Forest Emerald Green. Built for Delta State project sites, corporate fleets, agriculture, and heavy-duty highway haulage with rear differential lock and legendary 2.8L turbo-diesel durability.",
+      "specs": {
+        "horsepower": "201 hp @ 3,400 rpm",
+        "torque": "500 Nm @ 1,600 rpm",
+        "cylinders": "2.8L D-4D Turbo Diesel I4",
+        "fuelEconomy": "8.0 L / 100 km combined",
+        "fuelTankLiters": 80,
+        "doors": 4,
+        "groundClearance": "286 mm",
+        "cargoCapacity": "1,000 kg Payload Deck",
+        "interiorColor": "Black Utility Leather",
+        "upholstery": "Durable Perforated Leather"
+      },
+      "history": {
+        "origin": "Factory Brand New Stock",
+        "customsStatus": "Duty Cleared · Full Form",
+        "registrationStatus": "Brand New · First Reg Ready",
+        "accidentHistory": "Factory New · Zero Incidents",
+        "serviceHistory": "Pre-Delivery Fleet Inspected",
+        "keysIncluded": 2,
+        "warranty": "36-Month Powertrain Support"
+      },
+      "safetyFeatures": [
+        "Rear Differential Lock & Downhill Assist",
+        "7 Airbags & Reinforced Ladder Chassis",
+        "Trailer Sway & Vehicle Stability Control",
+        "Reverse Camera & Rear Sensors",
+        "All-Terrain Heavy-Duty Braking"
+      ],
+      "comfortFeatures": [
+        "8-Inch Touchscreen with CarPlay/Android Auto",
+        "Automatic Dual-Zone Climate Control",
+        "Side Steps & Factory Bed Liner",
+        "Cruise Control & Steering Audio Controls",
+        "Rear Cabin Ventilation Ducts",
+        "Power Folding Wing Mirrors"
+      ]
+    },
+    {
+      "id": "veh_camry_se_2021",
+      "stockCode": "MM-ASB-007",
+      "vin": "4T1G11AK4MU541928",
+      "make": "Toyota",
+      "model": "Camry",
+      "trim": "SE Nightshade Edition",
+      "year": 2021,
+      "category": "Sedan",
+      "condition": "Nigerian Used",
+      "status": "Available",
+      "priceNgn": 24800000,
+      "priceUsd": 16000,
+      "color": "Ruby Flare Red",
+      "colorHex": "#B91C1C",
+      "mileageKm": 58400,
+      "transmission": "Automatic",
+      "fuelType": "Petrol",
+      "engine": "2.5L Dynamic Force I4",
+      "drivetrain": "FWD",
+      "seats": 5,
+      "imageUrl": "/src/assets/images/car_camry_red_1798531803442.jpg",
+      "featured": false,
+      "onlineListed": true,
+      "onlineAllocation": 2,
+      "reservedUnits": 0,
+      "stockByLocation": {
+        "agbor_hq": 1,
+        "asaba_hub": 1,
+        "lagos_yard": 0
+      },
+      "highlights": [
+        "Single Owner · Full Service Book",
+        "Original Paint & Cold AC",
+        "Budget-Friendly Monthly Plan",
+        "Immediate Title Transfer Ready"
+      ],
+      "updatedAt": "2026-12-29T11:47:09.968Z",
+      "gallery": [
+        {
+          "url": "/src/assets/images/car_camry_red_1798531803442.jpg",
+          "label": "Exterior Front 3/4 View"
+        },
+        {
+          "url": "/src/assets/images/car_rear_three_quarter_1798545668422.jpg",
+          "label": "Rear Quarter & LED Taillights"
+        },
+        {
+          "url": "/src/assets/images/car_interior_cockpit_1798545667697.jpg",
+          "label": "Driver Cockpit & Digital Cluster"
+        },
+        {
+          "url": "/src/assets/images/car_interior_rear_cabin_1798545668485.jpg",
+          "label": "Rear Passenger Cabin & Roof"
+        },
+        {
+          "url": "/src/assets/images/car_engine_bay_detail_1798545669523.jpg",
+          "label": "Inspected Engine Bay"
+        },
+        {
+          "url": "/src/assets/images/car_wheel_brake_detail_1798545670090.jpg",
+          "label": "Alloy Wheel & Braking Assembly"
+        }
+      ],
+      "description": "Clean Nigerian-used 2021 Toyota Camry SE Nightshade Edition in Ruby Flare Red. Single careful owner with full maintenance history, cold factory AC, untouched original paint, smooth automatic transmission, and immediate title transfer papers.",
+      "specs": {
+        "horsepower": "203 hp @ 6,600 rpm",
+        "torque": "250 Nm @ 5,000 rpm",
+        "cylinders": "2.5L Dynamic Force I4",
+        "fuelEconomy": "7.4 L / 100 km combined",
+        "fuelTankLiters": 60,
+        "doors": 4,
+        "groundClearance": "145 mm",
+        "cargoCapacity": "428 Liters",
+        "interiorColor": "Jet Black Sport Trim",
+        "upholstery": "Leatherette & Fabric Sport"
+      },
+      "history": {
+        "origin": "Single-Owner Local Vehicle",
+        "customsStatus": "Verified Original Customs Papers",
+        "registrationStatus": "Delta State Title Ready for Transfer",
+        "accidentHistory": "Clean Original Body & Paint",
+        "serviceHistory": "Full Agbor Service Book",
+        "keysIncluded": 2,
+        "warranty": "6-Month Mayor Motors Engine Cover"
+      },
+      "safetyFeatures": [
+        "Toyota Safety Sense P Suite",
+        "Backup Camera with Dynamic Grid",
+        "10 Airbags & ABS Disc Brakes",
+        "Traction & Stability Control"
+      ],
+      "comfortFeatures": [
+        "Ice-Cold Dual-Zone Climate AC",
+        "Bluetooth & Apple CarPlay Audio",
+        "Sport-Tuned Suspension & Paddles",
+        "Keyless Entry & Alloy Wheels"
+      ]
+    },
+    {
+      "id": "veh_hiace_commuter_2023",
+      "stockCode": "MM-LGS-008",
+      "vin": "JTFRX22P900091843",
+      "make": "Toyota",
+      "model": "HiAce",
+      "trim": "High-Roof Executive Bus (15-Seat)",
+      "year": 2023,
+      "category": "Bus & Van",
+      "condition": "Foreign Used",
+      "status": "Available",
+      "priceNgn": 57500000,
+      "priceUsd": 37097,
+      "color": "Pure Fleet White",
+      "colorHex": "#E2E8F0",
+      "mileageKm": 34200,
+      "transmission": "Manual",
+      "fuelType": "Diesel",
+      "engine": "2.8L Turbo Diesel Commercial",
+      "drivetrain": "RWD",
+      "seats": 15,
+      "imageUrl": "/src/assets/images/car_highlander_white_1798531803780.jpg",
+      "featured": false,
+      "onlineListed": true,
+      "onlineAllocation": 2,
+      "reservedUnits": 0,
+      "stockByLocation": {
+        "agbor_hq": 0,
+        "asaba_hub": 1,
+        "lagos_yard": 1
+      },
+      "highlights": [
+        "Ideal for Intercity & School Fleet",
+        "Rear Cabin Dual AC Vents",
+        "Duty Paid · Complete Papers",
+        "Corporate Bulk Pricing Available"
+      ],
+      "updatedAt": "2026-12-29T11:47:09.968Z",
+      "gallery": [
+        {
+          "url": "/src/assets/images/car_highlander_white_1798531803780.jpg",
+          "label": "Exterior Front 3/4 View"
+        },
+        {
+          "url": "/src/assets/images/car_rear_three_quarter_1798545668422.jpg",
+          "label": "Rear Quarter & LED Taillights"
+        },
+        {
+          "url": "/src/assets/images/car_interior_cockpit_1798545667697.jpg",
+          "label": "Driver Cockpit & Digital Cluster"
+        },
+        {
+          "url": "/src/assets/images/car_interior_rear_cabin_1798545668485.jpg",
+          "label": "Rear Passenger Cabin & Roof"
+        },
+        {
+          "url": "/src/assets/images/car_engine_bay_detail_1798545669523.jpg",
+          "label": "Inspected Engine Bay"
+        },
+        {
+          "url": "/src/assets/images/car_wheel_brake_detail_1798545670090.jpg",
+          "label": "Alloy Wheel & Braking Assembly"
+        }
+      ],
+      "description": "High-roof 15-seat 2023 Toyota HiAce Commuter turbo-diesel bus tailored for intercity passenger transport, corporate staff shuttles, school runs, and church fleets. Fully serviced with dual rear cabin air conditioning vents and complete port clearance documents.",
+      "specs": {
+        "horsepower": "174 hp @ 3,400 rpm",
+        "torque": "420 Nm @ 1,400 rpm",
+        "cylinders": "2.8L Turbo Diesel I4",
+        "fuelEconomy": "8.9 L / 100 km combined",
+        "fuelTankLiters": 70,
+        "doors": 4,
+        "groundClearance": "185 mm",
+        "cargoCapacity": "15 Passengers + Rear Luggage",
+        "interiorColor": "Charcoal Fleet Grey",
+        "upholstery": "Heavy-Duty Wipe-Clean Fabric"
+      },
+      "history": {
+        "origin": "Clean Commercial Import",
+        "customsStatus": "Full Port Duty Cleared",
+        "registrationStatus": "Tokunbo · Commercial/Private Reg Ready",
+        "accidentHistory": "Clean — Straight Chassis Verified",
+        "serviceHistory": "Inspected Timing & Injectors",
+        "keysIncluded": 2,
+        "warranty": "12-Month Okobist Fleet Support"
+      },
+      "safetyFeatures": [
+        "ABS, Brake Assist & Hill-Start Control",
+        "3-Point Seatbelts for All 15 Seats",
+        "Dual Front Airbags & Side Impact Beams",
+        "High-Mount LED Stop Lamp & Rear Camera"
+      ],
+      "comfortFeatures": [
+        "Full-Length Dual Roof AC Vents",
+        "High-Roof Standing Headroom",
+        "Sliding Side Door with Step Well",
+        "USB Power Ports Across Cabin",
+        "Heavy-Duty Suspension for Intercity Roads"
+      ]
+    },
+    {
+      "id": "veh_lx600_2023",
+      "stockCode": "MM-LUX-003",
+      "vin": "JTJGB7CX1P4012945",
+      "year": 2023,
+      "make": "Lexus",
+      "model": "LX 600",
+      "trim": "F Sport Handling",
+      "category": "Luxury",
+      "condition": "Brand New",
+      "priceNgn": 195000000,
+      "mileageKm": 120,
+      "transmission": "Automatic",
+      "fuelType": "Petrol",
+      "drivetrain": "4WD",
+      "engine": "3.5L V6 Twin-Turbo",
+      "color": "Midnight Black",
+      "imageUrl": "/src/assets/images/car_mercedes_black_1798531804254.jpg",
+      "status": "Available",
+      "stockByLocation": {
+        "agbor_hq": 1,
+        "asaba_hub": 0,
+        "lagos_yard": 1
+      },
+      "onlineListed": true,
+      "onlineAllocation": 2,
+      "highlights": [
+        "Twin-Turbo V6",
+        "Mark Levinson Audio",
+        "Adaptive Variable Suspension"
+      ],
+      "description": "Brand new 2023 Lexus LX 600 F Sport combining flagship luxury with legendary Land Cruiser off-road capability. Features 25-speaker Mark Levinson audio and full 4WD crawl control.",
+      "specs": {
+        "horsepower": "409 hp @ 5,200 rpm",
+        "torque": "650 Nm @ 2,000 rpm",
+        "cylinders": "3.5L V6 Twin-Turbo",
+        "fuelEconomy": "12.4 L / 100 km combined",
+        "fuelTankLiters": 110,
+        "doors": 4,
+        "groundClearance": "225 mm",
+        "cargoCapacity": "1,246 Liters",
+        "interiorColor": "Circuit Red / Black",
+        "upholstery": "Semi-Aniline F Sport Leather"
+      },
+      "history": {
+        "origin": "Factory Brand New Import",
+        "customsStatus": "Duty Fully Paid (C-Number Verified)",
+        "registrationStatus": "First Registration Ready",
+        "accidentHistory": "Zero Mileage · Factory New",
+        "serviceHistory": "Pre-Delivery Okobist Certified",
+        "keysIncluded": 2,
+        "warranty": "36-Month Mayor Motors Support"
+      },
+      "safetyFeatures": [
+        "ABS, EBD & Electronic Stability Control",
+        "Multi-Airbag Occupant Protection System",
+        "Reverse Camera with Parking Sensors",
+        "Blind Spot Monitoring & Rear Alert",
+        "Tire Pressure Monitoring System (TPMS)",
+        "ISOFIX Child Seat Anchors"
+      ],
+      "comfortFeatures": [
+        "Dual-Zone Automatic Climate Control",
+        "Apple CarPlay & Android Auto Display",
+        "Keyless Entry & Push-Button Start",
+        "Power Adjustable Leather Seats",
+        "Bluetooth Hands-Free & USB-C Fast Charging",
+        "Multi-Function Steering Wheel Controls"
+      ],
+      "priceUsd": 125806,
+      "colorHex": "#18181B",
+      "seats": 7,
+      "featured": true,
+      "reservedUnits": 0,
+      "gallery": [
+        {
+          "url": "/src/assets/images/car_mercedes_black_1798531804254.jpg",
+          "label": "Exterior Front 3/4 View"
+        },
+        {
+          "url": "/src/assets/images/car_rear_three_quarter_1798545668422.jpg",
+          "label": "Rear Quarter & LED Taillights"
+        },
+        {
+          "url": "/src/assets/images/car_interior_cockpit_1798545667697.jpg",
+          "label": "Driver Cockpit & Digital Cluster"
+        },
+        {
+          "url": "/src/assets/images/car_interior_rear_cabin_1798545668485.jpg",
+          "label": "Rear Passenger Cabin & Roof"
+        },
+        {
+          "url": "/src/assets/images/car_engine_bay_detail_1798545669523.jpg",
+          "label": "Inspected Engine Bay"
+        },
+        {
+          "url": "/src/assets/images/car_wheel_brake_detail_1798545670090.jpg",
+          "label": "Alloy Wheel & Braking Assembly"
+        }
+      ],
+      "updatedAt": "2026-12-28T08:39:46.505Z"
+    },
+    {
+      "id": "veh_range_vogue_2022",
+      "stockCode": "MM-LUX-004",
+      "vin": "SALGS2SV3NA471823",
+      "year": 2022,
+      "make": "Land Rover",
+      "model": "Range Rover",
+      "trim": "Vogue Autobiography",
+      "category": "Luxury",
+      "condition": "Foreign Used",
+      "priceNgn": 168000000,
+      "mileageKm": 19400,
+      "transmission": "Automatic",
+      "fuelType": "Petrol",
+      "drivetrain": "4WD",
+      "engine": "3.0L Inline-6 Turbo MHEV",
+      "color": "Santorini Black",
+      "imageUrl": "/src/assets/images/hero_mayor_showroom_1798531801834.jpg",
+      "status": "Available",
+      "stockByLocation": {
+        "agbor_hq": 0,
+        "asaba_hub": 1,
+        "lagos_yard": 1
+      },
+      "onlineListed": true,
+      "onlineAllocation": 2,
+      "highlights": [
+        "Meridian Signature Sound",
+        "Air Suspension",
+        "Soft-Close Doors"
+      ],
+      "description": "Ultra-refined 2022 Range Rover Vogue Autobiography with full glass panoramic roof, heated/cooled rear executive seats, deployable side steps, and spotless customs papers.",
+      "specs": {
+        "horsepower": "395 hp @ 5,500 rpm",
+        "torque": "550 Nm @ 2,000 rpm",
+        "cylinders": "3.0L Inline-6 Turbo MHEV",
+        "fuelEconomy": "11.2 L / 100 km combined",
+        "fuelTankLiters": 90,
+        "doors": 4,
+        "groundClearance": "220 mm (Adjustable Air)",
+        "cargoCapacity": "707 Liters",
+        "interiorColor": "Perlino Ivory / Ebony",
+        "upholstery": "Windsor Semi-Aniline Leather"
+      },
+      "history": {
+        "origin": "UK / US Clean Title Import",
+        "customsStatus": "Duty Fully Paid",
+        "registrationStatus": "Unregistered Foreign Used (Tokunbo)",
+        "accidentHistory": "Clean — Zero Accidents Reported",
+        "serviceHistory": "Full Dealer Maintenance Records",
+        "keysIncluded": 2,
+        "warranty": "12-Month Okobist Powertrain Cover"
+      },
+      "safetyFeatures": [
+        "ABS, EBD & Electronic Stability Control",
+        "Multi-Airbag Occupant Protection System",
+        "Reverse Camera with Parking Sensors",
+        "Blind Spot Monitoring & Rear Alert",
+        "Tire Pressure Monitoring System (TPMS)",
+        "ISOFIX Child Seat Anchors"
+      ],
+      "comfortFeatures": [
+        "Dual-Zone Automatic Climate Control",
+        "Apple CarPlay & Android Auto Display",
+        "Keyless Entry & Push-Button Start",
+        "Power Adjustable Leather Seats",
+        "Bluetooth Hands-Free & USB-C Fast Charging",
+        "Multi-Function Steering Wheel Controls"
+      ],
+      "priceUsd": 108387,
+      "colorHex": "#18181B",
+      "seats": 5,
+      "featured": true,
+      "reservedUnits": 0,
+      "gallery": [
+        {
+          "url": "/src/assets/images/hero_mayor_showroom_1798531801834.jpg",
+          "label": "Exterior Front 3/4 View"
+        },
+        {
+          "url": "/src/assets/images/car_rear_three_quarter_1798545668422.jpg",
+          "label": "Rear Quarter & LED Taillights"
+        },
+        {
+          "url": "/src/assets/images/car_interior_cockpit_1798545667697.jpg",
+          "label": "Driver Cockpit & Digital Cluster"
+        },
+        {
+          "url": "/src/assets/images/car_interior_rear_cabin_1798545668485.jpg",
+          "label": "Rear Passenger Cabin & Roof"
+        },
+        {
+          "url": "/src/assets/images/car_engine_bay_detail_1798545669523.jpg",
+          "label": "Inspected Engine Bay"
+        },
+        {
+          "url": "/src/assets/images/car_wheel_brake_detail_1798545670090.jpg",
+          "label": "Alloy Wheel & Braking Assembly"
+        }
+      ],
+      "updatedAt": "2026-12-28T09:39:46.505Z"
+    },
+    {
+      "id": "veh_bmw_x7_2023",
+      "stockCode": "MM-LUX-005",
+      "vin": "5UX23EM09P9R14820",
+      "year": 2023,
+      "make": "BMW",
+      "model": "X7",
+      "trim": "xDrive40i M Sport",
+      "category": "Luxury",
+      "condition": "Foreign Used",
+      "priceNgn": 132000000,
+      "mileageKm": 16500,
+      "transmission": "Automatic",
+      "fuelType": "Hybrid",
+      "drivetrain": "AWD",
+      "engine": "3.0L TwinPower Turbo Inline-6",
+      "color": "Carbon Blue",
+      "imageUrl": "/src/assets/images/car_lexus_blue_1798531804170.jpg",
+      "status": "Available",
+      "stockByLocation": {
+        "agbor_hq": 1,
+        "asaba_hub": 0,
+        "lagos_yard": 1
+      },
+      "onlineListed": true,
+      "onlineAllocation": 2,
+      "highlights": [
+        "Curved OLED Display",
+        "Sky Lounge LED Roof",
+        "7-Seat Captain Chairs"
+      ],
+      "description": "Striking 2023 BMW X7 xDrive40i M Sport offering three spacious rows, Sky Lounge panoramic LED roof, adaptive two-axle air suspension, and BMW iDrive 8 curved display.",
+      "specs": {
+        "horsepower": "375 hp @ 5,200 rpm",
+        "torque": "520 Nm @ 1,850 rpm",
+        "cylinders": "3.0L Inline-6 TwinPower Turbo",
+        "fuelEconomy": "10.6 L / 100 km combined",
+        "fuelTankLiters": 83,
+        "doors": 4,
+        "groundClearance": "221 mm",
+        "cargoCapacity": "1,376 Liters",
+        "interiorColor": "Cognac Merino Leather",
+        "upholstery": "Extended Merino Leather"
+      },
+      "history": {
+        "origin": "US Clean Title Import",
+        "customsStatus": "Duty Fully Paid",
+        "registrationStatus": "Unregistered Foreign Used (Tokunbo)",
+        "accidentHistory": "Clean — Zero Accidents Reported",
+        "serviceHistory": "Full Dealer Maintenance Records",
+        "keysIncluded": 2,
+        "warranty": "12-Month Okobist Powertrain Cover"
+      },
+      "safetyFeatures": [
+        "ABS, EBD & Electronic Stability Control",
+        "Multi-Airbag Occupant Protection System",
+        "Reverse Camera with Parking Sensors",
+        "Blind Spot Monitoring & Rear Alert",
+        "Tire Pressure Monitoring System (TPMS)",
+        "ISOFIX Child Seat Anchors"
+      ],
+      "comfortFeatures": [
+        "Dual-Zone Automatic Climate Control",
+        "Apple CarPlay & Android Auto Display",
+        "Keyless Entry & Push-Button Start",
+        "Power Adjustable Leather Seats",
+        "Bluetooth Hands-Free & USB-C Fast Charging",
+        "Multi-Function Steering Wheel Controls"
+      ],
+      "priceUsd": 85161,
+      "colorHex": "#2563EB",
+      "seats": 7,
+      "featured": true,
+      "reservedUnits": 0,
+      "gallery": [
+        {
+          "url": "/src/assets/images/car_lexus_blue_1798531804170.jpg",
+          "label": "Exterior Front 3/4 View"
+        },
+        {
+          "url": "/src/assets/images/car_rear_three_quarter_1798545668422.jpg",
+          "label": "Rear Quarter & LED Taillights"
+        },
+        {
+          "url": "/src/assets/images/car_interior_cockpit_1798545667697.jpg",
+          "label": "Driver Cockpit & Digital Cluster"
+        },
+        {
+          "url": "/src/assets/images/car_interior_rear_cabin_1798545668485.jpg",
+          "label": "Rear Passenger Cabin & Roof"
+        },
+        {
+          "url": "/src/assets/images/car_engine_bay_detail_1798545669523.jpg",
+          "label": "Inspected Engine Bay"
+        },
+        {
+          "url": "/src/assets/images/car_wheel_brake_detail_1798545670090.jpg",
+          "label": "Alloy Wheel & Braking Assembly"
+        }
+      ],
+      "updatedAt": "2026-12-28T10:39:46.505Z"
+    },
+    {
+      "id": "veh_cayenne_2022",
+      "stockCode": "MM-LUX-006",
+      "vin": "WP1AA2AY8NDA09412",
+      "year": 2022,
+      "make": "Porsche",
+      "model": "Cayenne",
+      "trim": "Coupe Sport Chrono",
+      "category": "Luxury",
+      "condition": "Foreign Used",
+      "priceNgn": 118000000,
+      "mileageKm": 22100,
+      "transmission": "Automatic",
+      "fuelType": "Petrol",
+      "drivetrain": "AWD",
+      "engine": "3.0L V6 Turbo",
+      "color": "Carmine Red",
+      "imageUrl": "/src/assets/images/car_camry_red_1798531803442.jpg",
+      "status": "Available",
+      "stockByLocation": {
+        "agbor_hq": 1,
+        "asaba_hub": 0,
+        "lagos_yard": 0
+      },
+      "onlineListed": true,
+      "onlineAllocation": 1,
+      "highlights": [
+        "Sport Chrono Pack",
+        "Bose Surround",
+        "21-Inch RS Spyder Wheels"
+      ],
+      "description": "Athletic 2022 Porsche Cayenne Coupe finished in Carmine Red with Sport Chrono package, adaptive air suspension, and exhilarating everyday practicality.",
+      "specs": {
+        "horsepower": "335 hp @ 5,300 rpm",
+        "torque": "450 Nm @ 1,340 rpm",
+        "cylinders": "3.0L V6 Turbocharged",
+        "fuelEconomy": "11.4 L / 100 km combined",
+        "fuelTankLiters": 75,
+        "doors": 4,
+        "groundClearance": "190 mm",
+        "cargoCapacity": "625 Liters",
+        "interiorColor": "Black / Bordeaux Red",
+        "upholstery": "Smooth-Finish Porsche Leather"
+      },
+      "history": {
+        "origin": "US Clean Title Import",
+        "customsStatus": "Duty Fully Paid",
+        "registrationStatus": "Unregistered Foreign Used (Tokunbo)",
+        "accidentHistory": "Clean — Zero Accidents Reported",
+        "serviceHistory": "Dealer Serviced",
+        "keysIncluded": 2,
+        "warranty": "12-Month Okobist Powertrain Cover"
+      },
+      "safetyFeatures": [
+        "ABS, EBD & Electronic Stability Control",
+        "Multi-Airbag Occupant Protection System",
+        "Reverse Camera with Parking Sensors",
+        "Blind Spot Monitoring & Rear Alert",
+        "Tire Pressure Monitoring System (TPMS)",
+        "ISOFIX Child Seat Anchors"
+      ],
+      "comfortFeatures": [
+        "Dual-Zone Automatic Climate Control",
+        "Apple CarPlay & Android Auto Display",
+        "Keyless Entry & Push-Button Start",
+        "Power Adjustable Leather Seats",
+        "Bluetooth Hands-Free & USB-C Fast Charging",
+        "Multi-Function Steering Wheel Controls"
+      ],
+      "priceUsd": 76129,
+      "colorHex": "#DC2626",
+      "seats": 5,
+      "featured": true,
+      "reservedUnits": 0,
+      "gallery": [
+        {
+          "url": "/src/assets/images/car_camry_red_1798531803442.jpg",
+          "label": "Exterior Front 3/4 View"
+        },
+        {
+          "url": "/src/assets/images/car_rear_three_quarter_1798545668422.jpg",
+          "label": "Rear Quarter & LED Taillights"
+        },
+        {
+          "url": "/src/assets/images/car_interior_cockpit_1798545667697.jpg",
+          "label": "Driver Cockpit & Digital Cluster"
+        },
+        {
+          "url": "/src/assets/images/car_interior_rear_cabin_1798545668485.jpg",
+          "label": "Rear Passenger Cabin & Roof"
+        },
+        {
+          "url": "/src/assets/images/car_engine_bay_detail_1798545669523.jpg",
+          "label": "Inspected Engine Bay"
+        },
+        {
+          "url": "/src/assets/images/car_wheel_brake_detail_1798545670090.jpg",
+          "label": "Alloy Wheel & Braking Assembly"
+        }
+      ],
+      "updatedAt": "2026-12-28T11:39:46.505Z"
+    },
+    {
+      "id": "veh_prado_2023",
+      "stockCode": "MM-SUV-008",
+      "vin": "JTEBR3FJ9PK294012",
+      "year": 2023,
+      "make": "Toyota",
+      "model": "Land Cruiser Prado",
+      "trim": "TX-L 4WD",
+      "category": "SUV",
+      "condition": "Brand New",
+      "priceNgn": 112000000,
+      "mileageKm": 85,
+      "transmission": "Automatic",
+      "fuelType": "Petrol",
+      "drivetrain": "4WD",
+      "engine": "2.7L Dual VVT-i / 4.0L Option",
+      "color": "Super White",
+      "imageUrl": "/src/assets/images/car_highlander_white_1798531803780.jpg",
+      "status": "Available",
+      "stockByLocation": {
+        "agbor_hq": 2,
+        "asaba_hub": 1,
+        "lagos_yard": 1
+      },
+      "onlineListed": true,
+      "onlineAllocation": 3,
+      "highlights": [
+        "Full-Time 4WD",
+        "Cool Box Console",
+        "Dual Fuel Tank Ready"
+      ],
+      "description": "Nigeria’s trusted executive SUV: brand new 2023 Toyota Land Cruiser Prado TX-L built for both smooth expressways and rough terrain across Delta State and nationwide.",
+      "specs": {
+        "horsepower": "271 hp @ 5,600 rpm",
+        "torque": "381 Nm @ 4,400 rpm",
+        "cylinders": "4.0L V6 Dual VVT-i",
+        "fuelEconomy": "11.5 L / 100 km combined",
+        "fuelTankLiters": 150,
+        "doors": 4,
+        "groundClearance": "215 mm",
+        "cargoCapacity": "1,276 Liters",
+        "interiorColor": "Beige Leather",
+        "upholstery": "Premium Perforated Leather"
+      },
+      "history": {
+        "origin": "Factory Brand New Import",
+        "customsStatus": "Duty Fully Paid (C-Number Verified)",
+        "registrationStatus": "First Registration Ready",
+        "accidentHistory": "Zero Mileage · Factory New",
+        "serviceHistory": "Pre-Delivery Certified",
+        "keysIncluded": 2,
+        "warranty": "36-Month Mayor Motors Support"
+      },
+      "safetyFeatures": [
+        "ABS, EBD & Electronic Stability Control",
+        "Multi-Airbag Occupant Protection System",
+        "Reverse Camera with Parking Sensors",
+        "Blind Spot Monitoring & Rear Alert",
+        "Tire Pressure Monitoring System (TPMS)",
+        "ISOFIX Child Seat Anchors"
+      ],
+      "comfortFeatures": [
+        "Dual-Zone Automatic Climate Control",
+        "Apple CarPlay & Android Auto Display",
+        "Keyless Entry & Push-Button Start",
+        "Power Adjustable Leather Seats",
+        "Bluetooth Hands-Free & USB-C Fast Charging",
+        "Multi-Function Steering Wheel Controls"
+      ],
+      "priceUsd": 72258,
+      "colorHex": "#F1F5F9",
+      "seats": 7,
+      "featured": true,
+      "reservedUnits": 0,
+      "gallery": [
+        {
+          "url": "/src/assets/images/car_highlander_white_1798531803780.jpg",
+          "label": "Exterior Front 3/4 View"
+        },
+        {
+          "url": "/src/assets/images/car_rear_three_quarter_1798545668422.jpg",
+          "label": "Rear Quarter & LED Taillights"
+        },
+        {
+          "url": "/src/assets/images/car_interior_cockpit_1798545667697.jpg",
+          "label": "Driver Cockpit & Digital Cluster"
+        },
+        {
+          "url": "/src/assets/images/car_interior_rear_cabin_1798545668485.jpg",
+          "label": "Rear Passenger Cabin & Roof"
+        },
+        {
+          "url": "/src/assets/images/car_engine_bay_detail_1798545669523.jpg",
+          "label": "Inspected Engine Bay"
+        },
+        {
+          "url": "/src/assets/images/car_wheel_brake_detail_1798545670090.jpg",
+          "label": "Alloy Wheel & Braking Assembly"
+        }
+      ],
+      "updatedAt": "2026-12-28T13:39:46.505Z"
+    },
+    {
+      "id": "veh_rx350_2023",
+      "stockCode": "MM-SUV-009",
+      "vin": "2T2BAMCA8PC018432",
+      "year": 2023,
+      "make": "Lexus",
+      "model": "RX 350",
+      "trim": "F Sport AWD",
+      "category": "SUV",
+      "condition": "Foreign Used",
+      "priceNgn": 84000000,
+      "mileageKm": 18900,
+      "transmission": "Automatic",
+      "fuelType": "Petrol",
+      "drivetrain": "AWD",
+      "engine": "2.4L Turbo Inline-4",
+      "color": "Deep Blue Mica",
+      "imageUrl": "/src/assets/images/car_lexus_blue_1798531804170.jpg",
+      "status": "Available",
+      "stockByLocation": {
+        "agbor_hq": 2,
+        "asaba_hub": 1,
+        "lagos_yard": 1
+      },
+      "onlineListed": true,
+      "onlineAllocation": 4,
+      "highlights": [
+        "14-Inch Touchscreen",
+        "Head-Up Display",
+        "Panoramic Moonroof"
+      ],
+      "description": "Redesigned 2023 Lexus RX 350 F Sport AWD with crisp spindle body design, 14-inch Lexus Interface touchscreen, adaptive suspension, and whisper-quiet highway comfort.",
+      "specs": {
+        "horsepower": "275 hp @ 6,000 rpm",
+        "torque": "430 Nm @ 1,700 rpm",
+        "cylinders": "2.4L Turbocharged Inline-4",
+        "fuelEconomy": "9.8 L / 100 km combined",
+        "fuelTankLiters": 67,
+        "doors": 4,
+        "groundClearance": "205 mm",
+        "cargoCapacity": "838 Liters",
+        "interiorColor": "Rioja Red / Black",
+        "upholstery": "NuLuxe Sport Leather"
+      },
+      "history": {
+        "origin": "US Clean Title Import",
+        "customsStatus": "Duty Fully Paid",
+        "registrationStatus": "Unregistered Foreign Used (Tokunbo)",
+        "accidentHistory": "Clean — Zero Accidents Reported",
+        "serviceHistory": "Inspected at Agbor HQ",
+        "keysIncluded": 2,
+        "warranty": "12-Month Okobist Powertrain Cover"
+      },
+      "safetyFeatures": [
+        "ABS, EBD & Electronic Stability Control",
+        "Multi-Airbag Occupant Protection System",
+        "Reverse Camera with Parking Sensors",
+        "Blind Spot Monitoring & Rear Alert",
+        "Tire Pressure Monitoring System (TPMS)",
+        "ISOFIX Child Seat Anchors"
+      ],
+      "comfortFeatures": [
+        "Dual-Zone Automatic Climate Control",
+        "Apple CarPlay & Android Auto Display",
+        "Keyless Entry & Push-Button Start",
+        "Power Adjustable Leather Seats",
+        "Bluetooth Hands-Free & USB-C Fast Charging",
+        "Multi-Function Steering Wheel Controls"
+      ],
+      "priceUsd": 54194,
+      "colorHex": "#2563EB",
+      "seats": 5,
+      "featured": false,
+      "reservedUnits": 0,
+      "gallery": [
+        {
+          "url": "/src/assets/images/car_lexus_blue_1798531804170.jpg",
+          "label": "Exterior Front 3/4 View"
+        },
+        {
+          "url": "/src/assets/images/car_rear_three_quarter_1798545668422.jpg",
+          "label": "Rear Quarter & LED Taillights"
+        },
+        {
+          "url": "/src/assets/images/car_interior_cockpit_1798545667697.jpg",
+          "label": "Driver Cockpit & Digital Cluster"
+        },
+        {
+          "url": "/src/assets/images/car_interior_rear_cabin_1798545668485.jpg",
+          "label": "Rear Passenger Cabin & Roof"
+        },
+        {
+          "url": "/src/assets/images/car_engine_bay_detail_1798545669523.jpg",
+          "label": "Inspected Engine Bay"
+        },
+        {
+          "url": "/src/assets/images/car_wheel_brake_detail_1798545670090.jpg",
+          "label": "Alloy Wheel & Braking Assembly"
+        }
+      ],
+      "updatedAt": "2026-12-28T14:39:46.505Z"
+    },
+    {
+      "id": "veh_rav4_2022",
+      "stockCode": "MM-SUV-010",
+      "vin": "2T3P1RFV4NW291034",
+      "year": 2022,
+      "make": "Toyota",
+      "model": "RAV4",
+      "trim": "XLE Premium AWD",
+      "category": "SUV",
+      "condition": "Foreign Used",
+      "priceNgn": 42500000,
+      "mileageKm": 34200,
+      "transmission": "Automatic",
+      "fuelType": "Petrol",
+      "drivetrain": "AWD",
+      "engine": "2.5L 4-Cylinder Dynamic Force",
+      "color": "Glacier White",
+      "imageUrl": "/src/assets/images/car_highlander_white_1798531803780.jpg",
+      "status": "Available",
+      "stockByLocation": {
+        "agbor_hq": 2,
+        "asaba_hub": 2,
+        "lagos_yard": 1
+      },
+      "onlineListed": true,
+      "onlineAllocation": 4,
+      "highlights": [
+        "Ultra Fuel Efficient",
+        "Power Liftgate",
+        "Sunroof"
+      ],
+      "description": "Economical and versatile 2022 Toyota RAV4 XLE Premium AWD — ideal for city driving, family errands, and long inter-state trips with minimal maintenance cost.",
+      "specs": {
+        "horsepower": "203 hp @ 6,600 rpm",
+        "torque": "249 Nm @ 5,000 rpm",
+        "cylinders": "2.5L Inline-4 DOHC",
+        "fuelEconomy": "7.9 L / 100 km combined",
+        "fuelTankLiters": 55,
+        "doors": 4,
+        "groundClearance": "213 mm",
+        "cargoCapacity": "1,064 Liters",
+        "interiorColor": "Ash Gray SofTex",
+        "upholstery": "SofTex Synthetic Leather"
+      },
+      "history": {
+        "origin": "Canada / US Clean Title Import",
+        "customsStatus": "Duty Fully Paid",
+        "registrationStatus": "Unregistered Foreign Used (Tokunbo)",
+        "accidentHistory": "Clean — Zero Accidents Reported",
+        "serviceHistory": "Full Okobist Pre-Sale Check",
+        "keysIncluded": 2,
+        "warranty": "12-Month Okobist Powertrain Cover"
+      },
+      "safetyFeatures": [
+        "ABS, EBD & Electronic Stability Control",
+        "Multi-Airbag Occupant Protection System",
+        "Reverse Camera with Parking Sensors",
+        "Blind Spot Monitoring & Rear Alert",
+        "Tire Pressure Monitoring System (TPMS)",
+        "ISOFIX Child Seat Anchors"
+      ],
+      "comfortFeatures": [
+        "Dual-Zone Automatic Climate Control",
+        "Apple CarPlay & Android Auto Display",
+        "Keyless Entry & Push-Button Start",
+        "Power Adjustable Leather Seats",
+        "Bluetooth Hands-Free & USB-C Fast Charging",
+        "Multi-Function Steering Wheel Controls"
+      ],
+      "priceUsd": 27419,
+      "colorHex": "#F1F5F9",
+      "seats": 5,
+      "featured": false,
+      "reservedUnits": 0,
+      "gallery": [
+        {
+          "url": "/src/assets/images/car_highlander_white_1798531803780.jpg",
+          "label": "Exterior Front 3/4 View"
+        },
+        {
+          "url": "/src/assets/images/car_rear_three_quarter_1798545668422.jpg",
+          "label": "Rear Quarter & LED Taillights"
+        },
+        {
+          "url": "/src/assets/images/car_interior_cockpit_1798545667697.jpg",
+          "label": "Driver Cockpit & Digital Cluster"
+        },
+        {
+          "url": "/src/assets/images/car_interior_rear_cabin_1798545668485.jpg",
+          "label": "Rear Passenger Cabin & Roof"
+        },
+        {
+          "url": "/src/assets/images/car_engine_bay_detail_1798545669523.jpg",
+          "label": "Inspected Engine Bay"
+        },
+        {
+          "url": "/src/assets/images/car_wheel_brake_detail_1798545670090.jpg",
+          "label": "Alloy Wheel & Braking Assembly"
+        }
+      ],
+      "updatedAt": "2026-12-28T15:39:46.505Z"
+    },
+    {
+      "id": "veh_crv_2022",
+      "stockCode": "MM-SUV-011",
+      "vin": "5J6RW2H98NA014763",
+      "year": 2022,
+      "make": "Honda",
+      "model": "CR-V",
+      "trim": "Touring AWD",
+      "category": "SUV",
+      "condition": "Foreign Used",
+      "priceNgn": 41000000,
+      "mileageKm": 31800,
+      "transmission": "Automatic",
+      "fuelType": "Petrol",
+      "drivetrain": "AWD",
+      "engine": "1.5L VTEC Turbo",
+      "color": "Forest Green",
+      "imageUrl": "/src/assets/images/car_hilux_green_1798531805452.jpg",
+      "status": "Available",
+      "stockByLocation": {
+        "agbor_hq": 1,
+        "asaba_hub": 2,
+        "lagos_yard": 1
+      },
+      "onlineListed": true,
+      "onlineAllocation": 3,
+      "highlights": [
+        "Honda Sensing Suite",
+        "Wireless Charging",
+        "Hands-Free Tailgate"
+      ],
+      "description": "Top-trim 2022 Honda CR-V Touring AWD featuring Honda Sensing driver assistance, spacious second-row legroom, heated leather seats, and excellent fuel economy.",
+      "specs": {
+        "horsepower": "190 hp @ 5,600 rpm",
+        "torque": "243 Nm @ 2,000 rpm",
+        "cylinders": "1.5L VTEC Turbo Inline-4",
+        "fuelEconomy": "8.1 L / 100 km combined",
+        "fuelTankLiters": 53,
+        "doors": 4,
+        "groundClearance": "208 mm",
+        "cargoCapacity": "1,110 Liters",
+        "interiorColor": "Ivory Leather",
+        "upholstery": "Full Leather Trim"
+      },
+      "history": {
+        "origin": "US Clean Title Import",
+        "customsStatus": "Duty Fully Paid",
+        "registrationStatus": "Unregistered Foreign Used (Tokunbo)",
+        "accidentHistory": "Clean — Zero Accidents Reported",
+        "serviceHistory": "Dealer Serviced",
+        "keysIncluded": 2,
+        "warranty": "12-Month Okobist Powertrain Cover"
+      },
+      "safetyFeatures": [
+        "ABS, EBD & Electronic Stability Control",
+        "Multi-Airbag Occupant Protection System",
+        "Reverse Camera with Parking Sensors",
+        "Blind Spot Monitoring & Rear Alert",
+        "Tire Pressure Monitoring System (TPMS)",
+        "ISOFIX Child Seat Anchors"
+      ],
+      "comfortFeatures": [
+        "Dual-Zone Automatic Climate Control",
+        "Apple CarPlay & Android Auto Display",
+        "Keyless Entry & Push-Button Start",
+        "Power Adjustable Leather Seats",
+        "Bluetooth Hands-Free & USB-C Fast Charging",
+        "Multi-Function Steering Wheel Controls"
+      ],
+      "priceUsd": 26452,
+      "colorHex": "#16A34A",
+      "seats": 5,
+      "featured": false,
+      "reservedUnits": 0,
+      "gallery": [
+        {
+          "url": "/src/assets/images/car_hilux_green_1798531805452.jpg",
+          "label": "Exterior Front 3/4 View"
+        },
+        {
+          "url": "/src/assets/images/car_rear_three_quarter_1798545668422.jpg",
+          "label": "Rear Quarter & LED Taillights"
+        },
+        {
+          "url": "/src/assets/images/car_interior_cockpit_1798545667697.jpg",
+          "label": "Driver Cockpit & Digital Cluster"
+        },
+        {
+          "url": "/src/assets/images/car_interior_rear_cabin_1798545668485.jpg",
+          "label": "Rear Passenger Cabin & Roof"
+        },
+        {
+          "url": "/src/assets/images/car_engine_bay_detail_1798545669523.jpg",
+          "label": "Inspected Engine Bay"
+        },
+        {
+          "url": "/src/assets/images/car_wheel_brake_detail_1798545670090.jpg",
+          "label": "Alloy Wheel & Braking Assembly"
+        }
+      ],
+      "updatedAt": "2026-12-28T16:39:46.505Z"
+    },
+    {
+      "id": "veh_explorer_2021",
+      "stockCode": "MM-SUV-012",
+      "vin": "1FMSK8FH1MGA48290",
+      "year": 2021,
+      "make": "Ford",
+      "model": "Explorer",
+      "trim": "Limited 4WD",
+      "category": "SUV",
+      "condition": "Nigerian Used",
+      "priceNgn": 38500000,
+      "mileageKm": 52400,
+      "transmission": "Automatic",
+      "fuelType": "Petrol",
+      "drivetrain": "4WD",
+      "engine": "2.3L EcoBoost Turbo",
+      "color": "Obsidian Black",
+      "imageUrl": "/src/assets/images/car_mercedes_black_1798531804254.jpg",
+      "status": "Available",
+      "stockByLocation": {
+        "agbor_hq": 1,
+        "asaba_hub": 1,
+        "lagos_yard": 0
+      },
+      "onlineListed": true,
+      "onlineAllocation": 2,
+      "highlights": [
+        "Clean First Owner",
+        "B&O Sound System",
+        "3-Row Family Cabin"
+      ],
+      "description": "Well-maintained Nigerian used 2021 Ford Explorer Limited 4WD, single corporate owner, cold AC throughout all three rows, verified papers, and ready for immediate drive-off.",
+      "specs": {
+        "horsepower": "300 hp @ 5,500 rpm",
+        "torque": "420 Nm @ 3,500 rpm",
+        "cylinders": "2.3L EcoBoost Inline-4",
+        "fuelEconomy": "10.2 L / 100 km combined",
+        "fuelTankLiters": 76,
+        "doors": 4,
+        "groundClearance": "201 mm",
+        "cargoCapacity": "1,356 Liters",
+        "interiorColor": "Sandstone / Ebony",
+        "upholstery": "Leather-Trimmed Seating"
+      },
+      "history": {
+        "origin": "Local Corporate Fleet Trade-In",
+        "customsStatus": "Duty Paid & Verified",
+        "registrationStatus": "Registered (Clean Lagos/Delta Docs)",
+        "accidentHistory": "No Major Accidents Reported",
+        "serviceHistory": "Regularly Serviced",
+        "keysIncluded": 2,
+        "warranty": "6-Month Okobist Powertrain Cover"
+      },
+      "safetyFeatures": [
+        "ABS, EBD & Electronic Stability Control",
+        "Multi-Airbag Occupant Protection System",
+        "Reverse Camera with Parking Sensors",
+        "Blind Spot Monitoring & Rear Alert",
+        "Tire Pressure Monitoring System (TPMS)",
+        "ISOFIX Child Seat Anchors"
+      ],
+      "comfortFeatures": [
+        "Dual-Zone Automatic Climate Control",
+        "Apple CarPlay & Android Auto Display",
+        "Keyless Entry & Push-Button Start",
+        "Power Adjustable Leather Seats",
+        "Bluetooth Hands-Free & USB-C Fast Charging",
+        "Multi-Function Steering Wheel Controls"
+      ],
+      "priceUsd": 24839,
+      "colorHex": "#18181B",
+      "seats": 7,
+      "featured": false,
+      "reservedUnits": 0,
+      "gallery": [
+        {
+          "url": "/src/assets/images/car_mercedes_black_1798531804254.jpg",
+          "label": "Exterior Front 3/4 View"
+        },
+        {
+          "url": "/src/assets/images/car_rear_three_quarter_1798545668422.jpg",
+          "label": "Rear Quarter & LED Taillights"
+        },
+        {
+          "url": "/src/assets/images/car_interior_cockpit_1798545667697.jpg",
+          "label": "Driver Cockpit & Digital Cluster"
+        },
+        {
+          "url": "/src/assets/images/car_interior_rear_cabin_1798545668485.jpg",
+          "label": "Rear Passenger Cabin & Roof"
+        },
+        {
+          "url": "/src/assets/images/car_engine_bay_detail_1798545669523.jpg",
+          "label": "Inspected Engine Bay"
+        },
+        {
+          "url": "/src/assets/images/car_wheel_brake_detail_1798545670090.jpg",
+          "label": "Alloy Wheel & Braking Assembly"
+        }
+      ],
+      "updatedAt": "2026-12-28T17:39:46.505Z"
+    },
+    {
+      "id": "veh_palisade_2023",
+      "stockCode": "MM-SUV-013",
+      "vin": "KM8R7DGE3PU519204",
+      "year": 2023,
+      "make": "Hyundai",
+      "model": "Palisade",
+      "trim": "Calligraphy AWD",
+      "category": "SUV",
+      "condition": "Foreign Used",
+      "priceNgn": 66000000,
+      "mileageKm": 19800,
+      "transmission": "Automatic",
+      "fuelType": "Petrol",
+      "drivetrain": "AWD",
+      "engine": "3.8L V6 GDI",
+      "color": "Pearl White",
+      "imageUrl": "/src/assets/images/car_highlander_white_1798531803780.jpg",
+      "status": "Available",
+      "stockByLocation": {
+        "agbor_hq": 1,
+        "asaba_hub": 1,
+        "lagos_yard": 1
+      },
+      "onlineListed": true,
+      "onlineAllocation": 3,
+      "highlights": [
+        "Quilted Nappa Seats",
+        "Dual Sunroofs",
+        "Highway Driving Assist"
+      ],
+      "description": "Flagship 2023 Hyundai Palisade Calligraphy delivering luxury-level cabin materials, dual sunroofs, ventilated second-row captain chairs, and smooth V6 acceleration.",
+      "specs": {
+        "horsepower": "291 hp @ 6,000 rpm",
+        "torque": "355 Nm @ 5,200 rpm",
+        "cylinders": "3.8L V6 GDI",
+        "fuelEconomy": "10.8 L / 100 km combined",
+        "fuelTankLiters": 71,
+        "doors": 4,
+        "groundClearance": "203 mm",
+        "cargoCapacity": "1,297 Liters",
+        "interiorColor": "Beige Nappa Quilted",
+        "upholstery": "Premium Nappa Leather"
+      },
+      "history": {
+        "origin": "US Clean Title Import",
+        "customsStatus": "Duty Fully Paid",
+        "registrationStatus": "Unregistered Foreign Used (Tokunbo)",
+        "accidentHistory": "Clean — Zero Accidents Reported",
+        "serviceHistory": "Inspected at Agbor HQ",
+        "keysIncluded": 2,
+        "warranty": "12-Month Okobist Powertrain Cover"
+      },
+      "safetyFeatures": [
+        "ABS, EBD & Electronic Stability Control",
+        "Multi-Airbag Occupant Protection System",
+        "Reverse Camera with Parking Sensors",
+        "Blind Spot Monitoring & Rear Alert",
+        "Tire Pressure Monitoring System (TPMS)",
+        "ISOFIX Child Seat Anchors"
+      ],
+      "comfortFeatures": [
+        "Dual-Zone Automatic Climate Control",
+        "Apple CarPlay & Android Auto Display",
+        "Keyless Entry & Push-Button Start",
+        "Power Adjustable Leather Seats",
+        "Bluetooth Hands-Free & USB-C Fast Charging",
+        "Multi-Function Steering Wheel Controls"
+      ],
+      "priceUsd": 42581,
+      "colorHex": "#F1F5F9",
+      "seats": 7,
+      "featured": false,
+      "reservedUnits": 0,
+      "gallery": [
+        {
+          "url": "/src/assets/images/car_highlander_white_1798531803780.jpg",
+          "label": "Exterior Front 3/4 View"
+        },
+        {
+          "url": "/src/assets/images/car_rear_three_quarter_1798545668422.jpg",
+          "label": "Rear Quarter & LED Taillights"
+        },
+        {
+          "url": "/src/assets/images/car_interior_cockpit_1798545667697.jpg",
+          "label": "Driver Cockpit & Digital Cluster"
+        },
+        {
+          "url": "/src/assets/images/car_interior_rear_cabin_1798545668485.jpg",
+          "label": "Rear Passenger Cabin & Roof"
+        },
+        {
+          "url": "/src/assets/images/car_engine_bay_detail_1798545669523.jpg",
+          "label": "Inspected Engine Bay"
+        },
+        {
+          "url": "/src/assets/images/car_wheel_brake_detail_1798545670090.jpg",
+          "label": "Alloy Wheel & Braking Assembly"
+        }
+      ],
+      "updatedAt": "2026-12-28T18:39:46.505Z"
+    },
+    {
+      "id": "veh_telluride_2023",
+      "stockCode": "MM-SUV-014",
+      "vin": "5XYP5DGC2PG348192",
+      "year": 2023,
+      "make": "Kia",
+      "model": "Telluride",
+      "trim": "SX Prestige AWD",
+      "category": "SUV",
+      "condition": "Foreign Used",
+      "priceNgn": 63500000,
+      "mileageKm": 22900,
+      "transmission": "Automatic",
+      "fuelType": "Petrol",
+      "drivetrain": "AWD",
+      "engine": "3.8L V6 Lambda",
+      "color": "Deep Blue",
+      "imageUrl": "/src/assets/images/car_lexus_blue_1798531804170.jpg",
+      "status": "Available",
+      "stockByLocation": {
+        "agbor_hq": 1,
+        "asaba_hub": 0,
+        "lagos_yard": 1
+      },
+      "onlineListed": true,
+      "onlineAllocation": 2,
+      "highlights": [
+        "Harman Kardon Audio",
+        "Head-Up Display",
+        "Remote Smart Park"
+      ],
+      "description": "Award-winning 2023 Kia Telluride SX Prestige AWD with bold SUV presence, dual 12.3-inch panoramic screens, Harman Kardon surround audio, and plush three-row seating.",
+      "specs": {
+        "horsepower": "291 hp @ 6,000 rpm",
+        "torque": "355 Nm @ 5,200 rpm",
+        "cylinders": "3.8L V6 DOHC",
+        "fuelEconomy": "11.0 L / 100 km combined",
+        "fuelTankLiters": 71,
+        "doors": 4,
+        "groundClearance": "203 mm",
+        "cargoCapacity": "1,304 Liters",
+        "interiorColor": "Terracotta / Black",
+        "upholstery": "Nappa Leather"
+      },
+      "history": {
+        "origin": "US Clean Title Import",
+        "customsStatus": "Duty Fully Paid",
+        "registrationStatus": "Unregistered Foreign Used (Tokunbo)",
+        "accidentHistory": "Clean — Zero Accidents Reported",
+        "serviceHistory": "Okobist Certified",
+        "keysIncluded": 2,
+        "warranty": "12-Month Okobist Powertrain Cover"
+      },
+      "safetyFeatures": [
+        "ABS, EBD & Electronic Stability Control",
+        "Multi-Airbag Occupant Protection System",
+        "Reverse Camera with Parking Sensors",
+        "Blind Spot Monitoring & Rear Alert",
+        "Tire Pressure Monitoring System (TPMS)",
+        "ISOFIX Child Seat Anchors"
+      ],
+      "comfortFeatures": [
+        "Dual-Zone Automatic Climate Control",
+        "Apple CarPlay & Android Auto Display",
+        "Keyless Entry & Push-Button Start",
+        "Power Adjustable Leather Seats",
+        "Bluetooth Hands-Free & USB-C Fast Charging",
+        "Multi-Function Steering Wheel Controls"
+      ],
+      "priceUsd": 40968,
+      "colorHex": "#2563EB",
+      "seats": 7,
+      "featured": false,
+      "reservedUnits": 0,
+      "gallery": [
+        {
+          "url": "/src/assets/images/car_lexus_blue_1798531804170.jpg",
+          "label": "Exterior Front 3/4 View"
+        },
+        {
+          "url": "/src/assets/images/car_rear_three_quarter_1798545668422.jpg",
+          "label": "Rear Quarter & LED Taillights"
+        },
+        {
+          "url": "/src/assets/images/car_interior_cockpit_1798545667697.jpg",
+          "label": "Driver Cockpit & Digital Cluster"
+        },
+        {
+          "url": "/src/assets/images/car_interior_rear_cabin_1798545668485.jpg",
+          "label": "Rear Passenger Cabin & Roof"
+        },
+        {
+          "url": "/src/assets/images/car_engine_bay_detail_1798545669523.jpg",
+          "label": "Inspected Engine Bay"
+        },
+        {
+          "url": "/src/assets/images/car_wheel_brake_detail_1798545670090.jpg",
+          "label": "Alloy Wheel & Braking Assembly"
+        }
+      ],
+      "updatedAt": "2026-12-28T19:39:46.505Z"
+    },
+    {
+      "id": "veh_accord_2023",
+      "stockCode": "MM-SED-017",
+      "vin": "1HGCY2F89PA018472",
+      "year": 2023,
+      "make": "Honda",
+      "model": "Accord",
+      "trim": "Touring Hybrid",
+      "category": "Sedan",
+      "condition": "Foreign Used",
+      "priceNgn": 44500000,
+      "mileageKm": 17200,
+      "transmission": "Automatic",
+      "fuelType": "Hybrid",
+      "drivetrain": "FWD",
+      "engine": "2.0L Atkinson Hybrid",
+      "color": "Radiant Red",
+      "imageUrl": "/src/assets/images/car_camry_red_1798531803442.jpg",
+      "status": "Available",
+      "stockByLocation": {
+        "agbor_hq": 2,
+        "asaba_hub": 1,
+        "lagos_yard": 1
+      },
+      "onlineListed": true,
+      "onlineAllocation": 3,
+      "highlights": [
+        "Google Built-In",
+        "Bose 12-Speaker Audio",
+        "Outstanding MPG"
+      ],
+      "description": "Next-generation 2023 Honda Accord Touring Hybrid with sleek fastback styling, built-in Google Maps touchscreen, head-up display, and extraordinary fuel savings.",
+      "specs": {
+        "horsepower": "204 hp combined",
+        "torque": "335 Nm instant electric",
+        "cylinders": "2.0L Inline-4 Hybrid",
+        "fuelEconomy": "5.3 L / 100 km combined",
+        "fuelTankLiters": 48,
+        "doors": 4,
+        "groundClearance": "134 mm",
+        "cargoCapacity": "473 Liters",
+        "interiorColor": "Black Leather",
+        "upholstery": "Perforated Leather"
+      },
+      "history": {
+        "origin": "US Clean Title Import",
+        "customsStatus": "Duty Fully Paid",
+        "registrationStatus": "Unregistered Foreign Used (Tokunbo)",
+        "accidentHistory": "Clean — Zero Accidents Reported",
+        "serviceHistory": "Okobist Certified",
+        "keysIncluded": 2,
+        "warranty": "12-Month Okobist Powertrain Cover"
+      },
+      "safetyFeatures": [
+        "ABS, EBD & Electronic Stability Control",
+        "Multi-Airbag Occupant Protection System",
+        "Reverse Camera with Parking Sensors",
+        "Blind Spot Monitoring & Rear Alert",
+        "Tire Pressure Monitoring System (TPMS)",
+        "ISOFIX Child Seat Anchors"
+      ],
+      "comfortFeatures": [
+        "Dual-Zone Automatic Climate Control",
+        "Apple CarPlay & Android Auto Display",
+        "Keyless Entry & Push-Button Start",
+        "Power Adjustable Leather Seats",
+        "Bluetooth Hands-Free & USB-C Fast Charging",
+        "Multi-Function Steering Wheel Controls"
+      ],
+      "priceUsd": 28710,
+      "colorHex": "#DC2626",
+      "seats": 5,
+      "featured": false,
+      "reservedUnits": 0,
+      "gallery": [
+        {
+          "url": "/src/assets/images/car_camry_red_1798531803442.jpg",
+          "label": "Exterior Front 3/4 View"
+        },
+        {
+          "url": "/src/assets/images/car_rear_three_quarter_1798545668422.jpg",
+          "label": "Rear Quarter & LED Taillights"
+        },
+        {
+          "url": "/src/assets/images/car_interior_cockpit_1798545667697.jpg",
+          "label": "Driver Cockpit & Digital Cluster"
+        },
+        {
+          "url": "/src/assets/images/car_interior_rear_cabin_1798545668485.jpg",
+          "label": "Rear Passenger Cabin & Roof"
+        },
+        {
+          "url": "/src/assets/images/car_engine_bay_detail_1798545669523.jpg",
+          "label": "Inspected Engine Bay"
+        },
+        {
+          "url": "/src/assets/images/car_wheel_brake_detail_1798545670090.jpg",
+          "label": "Alloy Wheel & Braking Assembly"
+        }
+      ],
+      "updatedAt": "2026-12-28T22:39:46.505Z"
+    },
+    {
+      "id": "veh_corolla_2023",
+      "stockCode": "MM-SED-018",
+      "vin": "5YFS4MCE3PP149280",
+      "year": 2023,
+      "make": "Toyota",
+      "model": "Corolla",
+      "trim": "SE Sport",
+      "category": "Sedan",
+      "condition": "Foreign Used",
+      "priceNgn": 29500000,
+      "mileageKm": 24300,
+      "transmission": "Automatic",
+      "fuelType": "Petrol",
+      "drivetrain": "FWD",
+      "engine": "2.0L Dynamic Force 4-Cyl",
+      "color": "Classic White",
+      "imageUrl": "/src/assets/images/car_highlander_white_1798531803780.jpg",
+      "status": "Available",
+      "stockByLocation": {
+        "agbor_hq": 3,
+        "asaba_hub": 2,
+        "lagos_yard": 2
+      },
+      "onlineListed": true,
+      "onlineAllocation": 5,
+      "highlights": [
+        "Ultra-Low Running Cost",
+        "Safety Sense 3.0",
+        "Sport Body Kit"
+      ],
+      "description": "Dependable 2023 Toyota Corolla SE — unbeatable fuel economy, affordable maintenance parts everywhere in Nigeria, and Toyota Safety Sense 3.0 peace of mind.",
+      "specs": {
+        "horsepower": "169 hp @ 6,600 rpm",
+        "torque": "205 Nm @ 4,400 rpm",
+        "cylinders": "2.0L Inline-4 DOHC",
+        "fuelEconomy": "6.8 L / 100 km combined",
+        "fuelTankLiters": 50,
+        "doors": 4,
+        "groundClearance": "135 mm",
+        "cargoCapacity": "371 Liters",
+        "interiorColor": "Black Sport Fabric",
+        "upholstery": "Sport Fabric / SofTex Trim"
+      },
+      "history": {
+        "origin": "US Clean Title Import",
+        "customsStatus": "Duty Fully Paid",
+        "registrationStatus": "Unregistered Foreign Used (Tokunbo)",
+        "accidentHistory": "Clean — Zero Accidents Reported",
+        "serviceHistory": "Inspected at Agbor HQ",
+        "keysIncluded": 2,
+        "warranty": "12-Month Okobist Powertrain Cover"
+      },
+      "safetyFeatures": [
+        "ABS, EBD & Electronic Stability Control",
+        "Multi-Airbag Occupant Protection System",
+        "Reverse Camera with Parking Sensors",
+        "Blind Spot Monitoring & Rear Alert",
+        "Tire Pressure Monitoring System (TPMS)",
+        "ISOFIX Child Seat Anchors"
+      ],
+      "comfortFeatures": [
+        "Dual-Zone Automatic Climate Control",
+        "Apple CarPlay & Android Auto Display",
+        "Keyless Entry & Push-Button Start",
+        "Power Adjustable Leather Seats",
+        "Bluetooth Hands-Free & USB-C Fast Charging",
+        "Multi-Function Steering Wheel Controls"
+      ],
+      "priceUsd": 19032,
+      "colorHex": "#F1F5F9",
+      "seats": 5,
+      "featured": false,
+      "reservedUnits": 0,
+      "gallery": [
+        {
+          "url": "/src/assets/images/car_highlander_white_1798531803780.jpg",
+          "label": "Exterior Front 3/4 View"
+        },
+        {
+          "url": "/src/assets/images/car_rear_three_quarter_1798545668422.jpg",
+          "label": "Rear Quarter & LED Taillights"
+        },
+        {
+          "url": "/src/assets/images/car_interior_cockpit_1798545667697.jpg",
+          "label": "Driver Cockpit & Digital Cluster"
+        },
+        {
+          "url": "/src/assets/images/car_interior_rear_cabin_1798545668485.jpg",
+          "label": "Rear Passenger Cabin & Roof"
+        },
+        {
+          "url": "/src/assets/images/car_engine_bay_detail_1798545669523.jpg",
+          "label": "Inspected Engine Bay"
+        },
+        {
+          "url": "/src/assets/images/car_wheel_brake_detail_1798545670090.jpg",
+          "label": "Alloy Wheel & Braking Assembly"
+        }
+      ],
+      "updatedAt": "2026-12-28T23:39:46.505Z"
+    },
+    {
+      "id": "veh_c300_2022",
+      "stockCode": "MM-SED-019",
+      "vin": "W1KAF4HB8NR041928",
+      "year": 2022,
+      "make": "Mercedes-Benz",
+      "model": "C 300",
+      "trim": "AMG Line 4MATIC",
+      "category": "Sedan",
+      "condition": "Foreign Used",
+      "priceNgn": 58000000,
+      "mileageKm": 23400,
+      "transmission": "Automatic",
+      "fuelType": "Hybrid",
+      "drivetrain": "AWD",
+      "engine": "2.0L Turbo EQ Boost",
+      "color": "Obsidian Black",
+      "imageUrl": "/src/assets/images/hero_mayor_showroom_1798531801834.jpg",
+      "status": "Available",
+      "stockByLocation": {
+        "agbor_hq": 1,
+        "asaba_hub": 1,
+        "lagos_yard": 1
+      },
+      "onlineListed": true,
+      "onlineAllocation": 3,
+      "highlights": [
+        "Mini S-Class Cabin",
+        "Portrait OLED Screen",
+        "64-Color Ambient Light"
+      ],
+      "description": "Sleek 2022 Mercedes-Benz C 300 AMG Line with S-Class inspired portrait MBUX touchscreen, digital cockpit, EQ Boost hybrid smoothness, and crisp 4MATIC traction.",
+      "specs": {
+        "horsepower": "255 hp @ 5,800 rpm",
+        "torque": "400 Nm @ 2,000 rpm",
+        "cylinders": "2.0L Turbo Mild Hybrid",
+        "fuelEconomy": "8.4 L / 100 km combined",
+        "fuelTankLiters": 66,
+        "doors": 4,
+        "groundClearance": "132 mm",
+        "cargoCapacity": "455 Liters",
+        "interiorColor": "Sienna Brown / Black",
+        "upholstery": "MB-Tex Perforated Leather"
+      },
+      "history": {
+        "origin": "US Clean Title Import",
+        "customsStatus": "Duty Fully Paid",
+        "registrationStatus": "Unregistered Foreign Used (Tokunbo)",
+        "accidentHistory": "Clean — Zero Accidents Reported",
+        "serviceHistory": "Dealer Serviced",
+        "keysIncluded": 2,
+        "warranty": "12-Month Okobist Powertrain Cover"
+      },
+      "safetyFeatures": [
+        "ABS, EBD & Electronic Stability Control",
+        "Multi-Airbag Occupant Protection System",
+        "Reverse Camera with Parking Sensors",
+        "Blind Spot Monitoring & Rear Alert",
+        "Tire Pressure Monitoring System (TPMS)",
+        "ISOFIX Child Seat Anchors"
+      ],
+      "comfortFeatures": [
+        "Dual-Zone Automatic Climate Control",
+        "Apple CarPlay & Android Auto Display",
+        "Keyless Entry & Push-Button Start",
+        "Power Adjustable Leather Seats",
+        "Bluetooth Hands-Free & USB-C Fast Charging",
+        "Multi-Function Steering Wheel Controls"
+      ],
+      "priceUsd": 37419,
+      "colorHex": "#18181B",
+      "seats": 5,
+      "featured": false,
+      "reservedUnits": 0,
+      "gallery": [
+        {
+          "url": "/src/assets/images/hero_mayor_showroom_1798531801834.jpg",
+          "label": "Exterior Front 3/4 View"
+        },
+        {
+          "url": "/src/assets/images/car_rear_three_quarter_1798545668422.jpg",
+          "label": "Rear Quarter & LED Taillights"
+        },
+        {
+          "url": "/src/assets/images/car_interior_cockpit_1798545667697.jpg",
+          "label": "Driver Cockpit & Digital Cluster"
+        },
+        {
+          "url": "/src/assets/images/car_interior_rear_cabin_1798545668485.jpg",
+          "label": "Rear Passenger Cabin & Roof"
+        },
+        {
+          "url": "/src/assets/images/car_engine_bay_detail_1798545669523.jpg",
+          "label": "Inspected Engine Bay"
+        },
+        {
+          "url": "/src/assets/images/car_wheel_brake_detail_1798545670090.jpg",
+          "label": "Alloy Wheel & Braking Assembly"
+        }
+      ],
+      "updatedAt": "2026-12-29T00:39:46.505Z"
+    },
+    {
+      "id": "veh_es350_2022",
+      "stockCode": "MM-SED-020",
+      "vin": "58ADZ1B18NU128492",
+      "year": 2022,
+      "make": "Lexus",
+      "model": "ES 350",
+      "trim": "Ultra Luxury",
+      "category": "Sedan",
+      "condition": "Foreign Used",
+      "priceNgn": 48500000,
+      "mileageKm": 26100,
+      "transmission": "Automatic",
+      "fuelType": "Petrol",
+      "drivetrain": "FWD",
+      "engine": "3.5L V6 DOHC",
+      "color": "Deep Sapphire",
+      "imageUrl": "/src/assets/images/car_lexus_blue_1798531804170.jpg",
+      "status": "Available",
+      "stockByLocation": {
+        "agbor_hq": 2,
+        "asaba_hub": 1,
+        "lagos_yard": 1
+      },
+      "onlineListed": true,
+      "onlineAllocation": 3,
+      "highlights": [
+        "Whisper-Quiet Ride",
+        "Rear Sunshade",
+        "Mark Levinson Audio"
+      ],
+      "description": "Executive favorite 2022 Lexus ES 350 Ultra Luxury offering silky V6 performance, semi-aniline leather, power rear sunshade, and legendary long-term dependability.",
+      "specs": {
+        "horsepower": "302 hp @ 6,600 rpm",
+        "torque": "362 Nm @ 4,700 rpm",
+        "cylinders": "3.5L V6 DOHC",
+        "fuelEconomy": "9.1 L / 100 km combined",
+        "fuelTankLiters": 60,
+        "doors": 4,
+        "groundClearance": "150 mm",
+        "cargoCapacity": "454 Liters",
+        "interiorColor": "Acorn Semi-Aniline",
+        "upholstery": "Semi-Aniline Leather"
+      },
+      "history": {
+        "origin": "US Clean Title Import",
+        "customsStatus": "Duty Fully Paid",
+        "registrationStatus": "Unregistered Foreign Used (Tokunbo)",
+        "accidentHistory": "Clean — Zero Accidents Reported",
+        "serviceHistory": "Inspected at Agbor HQ",
+        "keysIncluded": 2,
+        "warranty": "12-Month Okobist Powertrain Cover"
+      },
+      "safetyFeatures": [
+        "ABS, EBD & Electronic Stability Control",
+        "Multi-Airbag Occupant Protection System",
+        "Reverse Camera with Parking Sensors",
+        "Blind Spot Monitoring & Rear Alert",
+        "Tire Pressure Monitoring System (TPMS)",
+        "ISOFIX Child Seat Anchors"
+      ],
+      "comfortFeatures": [
+        "Dual-Zone Automatic Climate Control",
+        "Apple CarPlay & Android Auto Display",
+        "Keyless Entry & Push-Button Start",
+        "Power Adjustable Leather Seats",
+        "Bluetooth Hands-Free & USB-C Fast Charging",
+        "Multi-Function Steering Wheel Controls"
+      ],
+      "priceUsd": 31290,
+      "colorHex": "#2563EB",
+      "seats": 5,
+      "featured": false,
+      "reservedUnits": 0,
+      "gallery": [
+        {
+          "url": "/src/assets/images/car_lexus_blue_1798531804170.jpg",
+          "label": "Exterior Front 3/4 View"
+        },
+        {
+          "url": "/src/assets/images/car_rear_three_quarter_1798545668422.jpg",
+          "label": "Rear Quarter & LED Taillights"
+        },
+        {
+          "url": "/src/assets/images/car_interior_cockpit_1798545667697.jpg",
+          "label": "Driver Cockpit & Digital Cluster"
+        },
+        {
+          "url": "/src/assets/images/car_interior_rear_cabin_1798545668485.jpg",
+          "label": "Rear Passenger Cabin & Roof"
+        },
+        {
+          "url": "/src/assets/images/car_engine_bay_detail_1798545669523.jpg",
+          "label": "Inspected Engine Bay"
+        },
+        {
+          "url": "/src/assets/images/car_wheel_brake_detail_1798545670090.jpg",
+          "label": "Alloy Wheel & Braking Assembly"
+        }
+      ],
+      "updatedAt": "2026-12-29T01:39:46.505Z"
+    },
+    {
+      "id": "veh_sonata_2021",
+      "stockCode": "MM-SED-021",
+      "vin": "KMHL34JA2MA140293",
+      "year": 2021,
+      "make": "Hyundai",
+      "model": "Sonata",
+      "trim": "Limited Turbo",
+      "category": "Sedan",
+      "condition": "Nigerian Used",
+      "priceNgn": 24500000,
+      "mileageKm": 49800,
+      "transmission": "Automatic",
+      "fuelType": "Petrol",
+      "drivetrain": "FWD",
+      "engine": "1.6L Turbo GDI",
+      "color": "Crimson Red",
+      "imageUrl": "/src/assets/images/car_camry_red_1798531803442.jpg",
+      "status": "Available",
+      "stockByLocation": {
+        "agbor_hq": 1,
+        "asaba_hub": 1,
+        "lagos_yard": 0
+      },
+      "onlineListed": true,
+      "onlineAllocation": 2,
+      "highlights": [
+        "Blind-View Camera",
+        "Smart Park Assist",
+        "Panoramic Roof"
+      ],
+      "description": "Clean Nigerian used 2021 Hyundai Sonata Limited featuring digital blind-view gauge cameras, remote smart park, Bose audio, and spotless interior condition.",
+      "specs": {
+        "horsepower": "180 hp @ 5,500 rpm",
+        "torque": "264 Nm @ 1,500 rpm",
+        "cylinders": "1.6L Turbo Inline-4",
+        "fuelEconomy": "7.6 L / 100 km combined",
+        "fuelTankLiters": 60,
+        "doors": 4,
+        "groundClearance": "135 mm",
+        "cargoCapacity": "453 Liters",
+        "interiorColor": "Dark Gray Leather",
+        "upholstery": "Full Leather Trim"
+      },
+      "history": {
+        "origin": "Local Private Owner Trade-In",
+        "customsStatus": "Duty Paid & Verified",
+        "registrationStatus": "Registered (Clean Docs)",
+        "accidentHistory": "No Major Accidents Reported",
+        "serviceHistory": "Regularly Serviced",
+        "keysIncluded": 2,
+        "warranty": "6-Month Okobist Powertrain Cover"
+      },
+      "safetyFeatures": [
+        "ABS, EBD & Electronic Stability Control",
+        "Multi-Airbag Occupant Protection System",
+        "Reverse Camera with Parking Sensors",
+        "Blind Spot Monitoring & Rear Alert",
+        "Tire Pressure Monitoring System (TPMS)",
+        "ISOFIX Child Seat Anchors"
+      ],
+      "comfortFeatures": [
+        "Dual-Zone Automatic Climate Control",
+        "Apple CarPlay & Android Auto Display",
+        "Keyless Entry & Push-Button Start",
+        "Power Adjustable Leather Seats",
+        "Bluetooth Hands-Free & USB-C Fast Charging",
+        "Multi-Function Steering Wheel Controls"
+      ],
+      "priceUsd": 15806,
+      "colorHex": "#DC2626",
+      "seats": 5,
+      "featured": false,
+      "reservedUnits": 0,
+      "gallery": [
+        {
+          "url": "/src/assets/images/car_camry_red_1798531803442.jpg",
+          "label": "Exterior Front 3/4 View"
+        },
+        {
+          "url": "/src/assets/images/car_rear_three_quarter_1798545668422.jpg",
+          "label": "Rear Quarter & LED Taillights"
+        },
+        {
+          "url": "/src/assets/images/car_interior_cockpit_1798545667697.jpg",
+          "label": "Driver Cockpit & Digital Cluster"
+        },
+        {
+          "url": "/src/assets/images/car_interior_rear_cabin_1798545668485.jpg",
+          "label": "Rear Passenger Cabin & Roof"
+        },
+        {
+          "url": "/src/assets/images/car_engine_bay_detail_1798545669523.jpg",
+          "label": "Inspected Engine Bay"
+        },
+        {
+          "url": "/src/assets/images/car_wheel_brake_detail_1798545670090.jpg",
+          "label": "Alloy Wheel & Braking Assembly"
+        }
+      ],
+      "updatedAt": "2026-12-29T02:39:46.505Z"
+    },
+    {
+      "id": "veh_ranger_2023",
+      "stockCode": "MM-TRK-023",
+      "vin": "6FPPXXMJ2PNM19283",
+      "year": 2023,
+      "make": "Ford",
+      "model": "Ranger",
+      "trim": "Wildtrak 4x4",
+      "category": "Pickup & Truck",
+      "condition": "Foreign Used",
+      "priceNgn": 56000000,
+      "mileageKm": 19200,
+      "transmission": "Automatic",
+      "fuelType": "Diesel",
+      "drivetrain": "4WD",
+      "engine": "2.0L Bi-Turbo Diesel",
+      "color": "Forest Green",
+      "imageUrl": "/src/assets/images/car_hilux_green_1798531805452.jpg",
+      "status": "Available",
+      "stockByLocation": {
+        "agbor_hq": 1,
+        "asaba_hub": 1,
+        "lagos_yard": 1
+      },
+      "onlineListed": true,
+      "onlineAllocation": 3,
+      "highlights": [
+        "Bi-Turbo Torque",
+        "12-Inch Portrait SYNC 4",
+        "3.5-Ton Towing"
+      ],
+      "description": "Rugged yet refined 2023 Ford Ranger Wildtrak 4x4 with SYNC 4 portrait display, selectable drive modes, spray-in bedliner, and serious towing strength.",
+      "specs": {
+        "horsepower": "207 hp @ 3,750 rpm",
+        "torque": "500 Nm @ 1,750 rpm",
+        "cylinders": "2.0L Bi-Turbo Diesel Inline-4",
+        "fuelEconomy": "8.9 L / 100 km combined",
+        "fuelTankLiters": 80,
+        "doors": 4,
+        "groundClearance": "235 mm",
+        "cargoCapacity": "1,050 kg Payload",
+        "interiorColor": "Ebony with Orange Stitch",
+        "upholstery": "Wildtrak Leather Trim"
+      },
+      "history": {
+        "origin": "UK / South Africa Clean Import",
+        "customsStatus": "Duty Fully Paid",
+        "registrationStatus": "Unregistered Foreign Used (Tokunbo)",
+        "accidentHistory": "Clean — Zero Accidents Reported",
+        "serviceHistory": "Full Okobist Inspection",
+        "keysIncluded": 2,
+        "warranty": "12-Month Okobist Powertrain Cover"
+      },
+      "safetyFeatures": [
+        "ABS, EBD & Electronic Stability Control",
+        "Multi-Airbag Occupant Protection System",
+        "Reverse Camera with Parking Sensors",
+        "Blind Spot Monitoring & Rear Alert",
+        "Tire Pressure Monitoring System (TPMS)",
+        "ISOFIX Child Seat Anchors"
+      ],
+      "comfortFeatures": [
+        "Dual-Zone Automatic Climate Control",
+        "Apple CarPlay & Android Auto Display",
+        "Keyless Entry & Push-Button Start",
+        "Power Adjustable Leather Seats",
+        "Bluetooth Hands-Free & USB-C Fast Charging",
+        "Multi-Function Steering Wheel Controls"
+      ],
+      "priceUsd": 36129,
+      "colorHex": "#16A34A",
+      "seats": 5,
+      "featured": false,
+      "reservedUnits": 0,
+      "gallery": [
+        {
+          "url": "/src/assets/images/car_hilux_green_1798531805452.jpg",
+          "label": "Exterior Front 3/4 View"
+        },
+        {
+          "url": "/src/assets/images/car_rear_three_quarter_1798545668422.jpg",
+          "label": "Rear Quarter & LED Taillights"
+        },
+        {
+          "url": "/src/assets/images/car_interior_cockpit_1798545667697.jpg",
+          "label": "Driver Cockpit & Digital Cluster"
+        },
+        {
+          "url": "/src/assets/images/car_interior_rear_cabin_1798545668485.jpg",
+          "label": "Rear Passenger Cabin & Roof"
+        },
+        {
+          "url": "/src/assets/images/car_engine_bay_detail_1798545669523.jpg",
+          "label": "Inspected Engine Bay"
+        },
+        {
+          "url": "/src/assets/images/car_wheel_brake_detail_1798545670090.jpg",
+          "label": "Alloy Wheel & Braking Assembly"
+        }
+      ],
+      "updatedAt": "2026-12-29T04:39:46.505Z"
+    },
+    {
+      "id": "veh_tacoma_2022",
+      "stockCode": "MM-TRK-024",
+      "vin": "3TMCZ5AN8NM510293",
+      "year": 2022,
+      "make": "Toyota",
+      "model": "Tacoma",
+      "trim": "TRD Pro 4x4",
+      "category": "Pickup & Truck",
+      "condition": "Foreign Used",
+      "priceNgn": 52500000,
+      "mileageKm": 28900,
+      "transmission": "Automatic",
+      "fuelType": "Petrol",
+      "drivetrain": "4WD",
+      "engine": "3.5L V6 DOHC",
+      "color": "Army Green",
+      "imageUrl": "/src/assets/images/car_hilux_green_1798531805452.jpg",
+      "status": "Available",
+      "stockByLocation": {
+        "agbor_hq": 1,
+        "asaba_hub": 0,
+        "lagos_yard": 1
+      },
+      "onlineListed": true,
+      "onlineAllocation": 2,
+      "highlights": [
+        "FOX Internal Bypass Shocks",
+        "Skid Plate Armor",
+        "Crawl Control"
+      ],
+      "description": "Off-road legend 2022 Toyota Tacoma TRD Pro equipped with FOX racing shocks, aluminum skid plate, TRD exhaust, and bulletproof V6 reliability.",
+      "specs": {
+        "horsepower": "278 hp @ 6,000 rpm",
+        "torque": "359 Nm @ 4,600 rpm",
+        "cylinders": "3.5L V6 DOHC",
+        "fuelEconomy": "11.2 L / 100 km combined",
+        "fuelTankLiters": 80,
+        "doors": 4,
+        "groundClearance": "240 mm",
+        "cargoCapacity": "680 kg Payload",
+        "interiorColor": "Black TRD Pro Leather",
+        "upholstery": "TRD Embroidered Leather"
+      },
+      "history": {
+        "origin": "US Clean Title Import",
+        "customsStatus": "Duty Fully Paid",
+        "registrationStatus": "Unregistered Foreign Used (Tokunbo)",
+        "accidentHistory": "Clean — Zero Accidents Reported",
+        "serviceHistory": "Dealer Serviced",
+        "keysIncluded": 2,
+        "warranty": "12-Month Okobist Powertrain Cover"
+      },
+      "safetyFeatures": [
+        "ABS, EBD & Electronic Stability Control",
+        "Multi-Airbag Occupant Protection System",
+        "Reverse Camera with Parking Sensors",
+        "Blind Spot Monitoring & Rear Alert",
+        "Tire Pressure Monitoring System (TPMS)",
+        "ISOFIX Child Seat Anchors"
+      ],
+      "comfortFeatures": [
+        "Dual-Zone Automatic Climate Control",
+        "Apple CarPlay & Android Auto Display",
+        "Keyless Entry & Push-Button Start",
+        "Power Adjustable Leather Seats",
+        "Bluetooth Hands-Free & USB-C Fast Charging",
+        "Multi-Function Steering Wheel Controls"
+      ],
+      "priceUsd": 33871,
+      "colorHex": "#16A34A",
+      "seats": 5,
+      "featured": false,
+      "reservedUnits": 0,
+      "gallery": [
+        {
+          "url": "/src/assets/images/car_hilux_green_1798531805452.jpg",
+          "label": "Exterior Front 3/4 View"
+        },
+        {
+          "url": "/src/assets/images/car_rear_three_quarter_1798545668422.jpg",
+          "label": "Rear Quarter & LED Taillights"
+        },
+        {
+          "url": "/src/assets/images/car_interior_cockpit_1798545667697.jpg",
+          "label": "Driver Cockpit & Digital Cluster"
+        },
+        {
+          "url": "/src/assets/images/car_interior_rear_cabin_1798545668485.jpg",
+          "label": "Rear Passenger Cabin & Roof"
+        },
+        {
+          "url": "/src/assets/images/car_engine_bay_detail_1798545669523.jpg",
+          "label": "Inspected Engine Bay"
+        },
+        {
+          "url": "/src/assets/images/car_wheel_brake_detail_1798545670090.jpg",
+          "label": "Alloy Wheel & Braking Assembly"
+        }
+      ],
+      "updatedAt": "2026-12-29T05:39:46.505Z"
+    },
+    {
+      "id": "veh_l200_2023",
+      "stockCode": "MM-TRK-025",
+      "vin": "MMBJJKL10PH019284",
+      "year": 2023,
+      "make": "Mitsubishi",
+      "model": "L200 Triton",
+      "trim": "GLS Double Cab 4WD",
+      "category": "Pickup & Truck",
+      "condition": "Brand New",
+      "priceNgn": 48000000,
+      "mileageKm": 60,
+      "transmission": "Manual",
+      "fuelType": "Diesel",
+      "drivetrain": "4WD",
+      "engine": "2.4L MIVEC Turbo Diesel",
+      "color": "Emerald Green",
+      "imageUrl": "/src/assets/images/car_hilux_green_1798531805452.jpg",
+      "status": "Available",
+      "stockByLocation": {
+        "agbor_hq": 2,
+        "asaba_hub": 1,
+        "lagos_yard": 2
+      },
+      "onlineListed": true,
+      "onlineAllocation": 4,
+      "highlights": [
+        "Super Select 4WD",
+        "Heavy-Duty Chassis",
+        "Fleet Value Leader"
+      ],
+      "description": "Workhorse brand new 2023 Mitsubishi L200 Triton double cab ideal for logistics, farming, construction, and telecom fleet operations across West Africa.",
+      "specs": {
+        "horsepower": "178 hp @ 3,500 rpm",
+        "torque": "430 Nm @ 2,500 rpm",
+        "cylinders": "2.4L Turbo Diesel Inline-4",
+        "fuelEconomy": "8.2 L / 100 km combined",
+        "fuelTankLiters": 75,
+        "doors": 4,
+        "groundClearance": "220 mm",
+        "cargoCapacity": "1,045 kg Payload",
+        "interiorColor": "Charcoal Fabric",
+        "upholstery": "Durable Utility Cloth"
+      },
+      "history": {
+        "origin": "Factory Brand New Import",
+        "customsStatus": "Duty Fully Paid",
+        "registrationStatus": "First Registration Ready",
+        "accidentHistory": "Zero Mileage · Factory New",
+        "serviceHistory": "Pre-Delivery Certified",
+        "keysIncluded": 2,
+        "warranty": "24-Month Mayor Motors Support"
+      },
+      "safetyFeatures": [
+        "ABS, EBD & Electronic Stability Control",
+        "Multi-Airbag Occupant Protection System",
+        "Reverse Camera with Parking Sensors",
+        "Blind Spot Monitoring & Rear Alert",
+        "Tire Pressure Monitoring System (TPMS)",
+        "ISOFIX Child Seat Anchors"
+      ],
+      "comfortFeatures": [
+        "Dual-Zone Automatic Climate Control",
+        "Apple CarPlay & Android Auto Display",
+        "Keyless Entry & Push-Button Start",
+        "Power Adjustable Leather Seats",
+        "Bluetooth Hands-Free & USB-C Fast Charging",
+        "Multi-Function Steering Wheel Controls"
+      ],
+      "priceUsd": 30968,
+      "colorHex": "#16A34A",
+      "seats": 5,
+      "featured": false,
+      "reservedUnits": 0,
+      "gallery": [
+        {
+          "url": "/src/assets/images/car_hilux_green_1798531805452.jpg",
+          "label": "Exterior Front 3/4 View"
+        },
+        {
+          "url": "/src/assets/images/car_rear_three_quarter_1798545668422.jpg",
+          "label": "Rear Quarter & LED Taillights"
+        },
+        {
+          "url": "/src/assets/images/car_interior_cockpit_1798545667697.jpg",
+          "label": "Driver Cockpit & Digital Cluster"
+        },
+        {
+          "url": "/src/assets/images/car_interior_rear_cabin_1798545668485.jpg",
+          "label": "Rear Passenger Cabin & Roof"
+        },
+        {
+          "url": "/src/assets/images/car_engine_bay_detail_1798545669523.jpg",
+          "label": "Inspected Engine Bay"
+        },
+        {
+          "url": "/src/assets/images/car_wheel_brake_detail_1798545670090.jpg",
+          "label": "Alloy Wheel & Braking Assembly"
+        }
+      ],
+      "updatedAt": "2026-12-29T06:39:46.505Z"
+    },
+    {
+      "id": "veh_actros_2020",
+      "stockCode": "MM-TRK-026",
+      "vin": "WDB96340310482910",
+      "year": 2020,
+      "make": "Mercedes-Benz",
+      "model": "Actros 2545",
+      "trim": "Tractor Head 6x2",
+      "category": "Pickup & Truck",
+      "condition": "Foreign Used",
+      "priceNgn": 78000000,
+      "mileageKm": 184000,
+      "transmission": "Automatic",
+      "fuelType": "Diesel",
+      "drivetrain": "RWD",
+      "engine": "12.8L OM471 Inline-6 Diesel",
+      "color": "Arctic White",
+      "imageUrl": "/src/assets/images/car_highlander_white_1798531803780.jpg",
+      "status": "Available",
+      "stockByLocation": {
+        "agbor_hq": 1,
+        "asaba_hub": 0,
+        "lagos_yard": 2
+      },
+      "onlineListed": true,
+      "onlineAllocation": 3,
+      "highlights": [
+        "Sleeper Cab",
+        "Powershift 3 Auto",
+        "Port Haulage Ready"
+      ],
+      "description": "Commercial-grade 2020 Mercedes-Benz Actros 2545 tractor head engineered for heavy inter-state freight, port container haulage, and long-distance reliability.",
+      "specs": {
+        "horsepower": "449 hp @ 1,600 rpm",
+        "torque": "2,200 Nm @ 1,100 rpm",
+        "cylinders": "12.8L Inline-6 Turbo Diesel",
+        "fuelEconomy": "29 L / 100 km loaded",
+        "fuelTankLiters": 570,
+        "doors": 2,
+        "groundClearance": "250 mm",
+        "cargoCapacity": "44-Ton GCW Rating",
+        "interiorColor": "Anthracite Commercial",
+        "upholstery": "Heavy-Duty Ergonomic Fabric"
+      },
+      "history": {
+        "origin": "Germany / Europe Direct Import",
+        "customsStatus": "Duty Fully Paid (C-Number Verified)",
+        "registrationStatus": "Unregistered Foreign Used (Tokunbo)",
+        "accidentHistory": "Clean Commercial History",
+        "serviceHistory": "Fleet Maintenance Log Included",
+        "keysIncluded": 2,
+        "warranty": "6-Month Drivetrain Cover"
+      },
+      "safetyFeatures": [
+        "ABS, EBD & Electronic Stability Control",
+        "Multi-Airbag Occupant Protection System",
+        "Reverse Camera with Parking Sensors",
+        "Blind Spot Monitoring & Rear Alert",
+        "Tire Pressure Monitoring System (TPMS)",
+        "ISOFIX Child Seat Anchors"
+      ],
+      "comfortFeatures": [
+        "Dual-Zone Automatic Climate Control",
+        "Apple CarPlay & Android Auto Display",
+        "Keyless Entry & Push-Button Start",
+        "Power Adjustable Leather Seats",
+        "Bluetooth Hands-Free & USB-C Fast Charging",
+        "Multi-Function Steering Wheel Controls"
+      ],
+      "priceUsd": 50323,
+      "colorHex": "#F1F5F9",
+      "seats": 2,
+      "featured": false,
+      "reservedUnits": 0,
+      "gallery": [
+        {
+          "url": "/src/assets/images/car_highlander_white_1798531803780.jpg",
+          "label": "Exterior Front 3/4 View"
+        },
+        {
+          "url": "/src/assets/images/car_rear_three_quarter_1798545668422.jpg",
+          "label": "Rear Quarter & LED Taillights"
+        },
+        {
+          "url": "/src/assets/images/car_interior_cockpit_1798545667697.jpg",
+          "label": "Driver Cockpit & Digital Cluster"
+        },
+        {
+          "url": "/src/assets/images/car_interior_rear_cabin_1798545668485.jpg",
+          "label": "Rear Passenger Cabin & Roof"
+        },
+        {
+          "url": "/src/assets/images/car_engine_bay_detail_1798545669523.jpg",
+          "label": "Inspected Engine Bay"
+        },
+        {
+          "url": "/src/assets/images/car_wheel_brake_detail_1798545670090.jpg",
+          "label": "Alloy Wheel & Braking Assembly"
+        }
+      ],
+      "updatedAt": "2026-12-29T07:39:46.505Z"
+    },
+    {
+      "id": "veh_hiace_2023",
+      "stockCode": "MM-BUS-027",
+      "vin": "JTFSX22P906094128",
+      "year": 2023,
+      "make": "Toyota",
+      "model": "Hiace",
+      "trim": "High Roof 15-Seater",
+      "category": "Bus & Van",
+      "condition": "Brand New",
+      "priceNgn": 58500000,
+      "mileageKm": 75,
+      "transmission": "Manual",
+      "fuelType": "Petrol",
+      "drivetrain": "RWD",
+      "engine": "2.7L VVT-i 4-Cyl",
+      "color": "Glacier White",
+      "imageUrl": "/src/assets/images/car_highlander_white_1798531803780.jpg",
+      "status": "Available",
+      "stockByLocation": {
+        "agbor_hq": 2,
+        "asaba_hub": 2,
+        "lagos_yard": 3
+      },
+      "onlineListed": true,
+      "onlineAllocation": 6,
+      "highlights": [
+        "Rear Ducted AC",
+        "High-Roof Standing Room",
+        "Transport Fleet Ready"
+      ],
+      "description": "Nigeria’s #1 commercial commuter bus: brand new 2023 Toyota Hiace High Roof 15-seater with dual overhead AC vents, reinforced suspension, and low cost per kilometer.",
+      "specs": {
+        "horsepower": "160 hp @ 5,200 rpm",
+        "torque": "243 Nm @ 4,000 rpm",
+        "cylinders": "2.7L VVT-i Inline-4",
+        "fuelEconomy": "11.4 L / 100 km combined",
+        "fuelTankLiters": 70,
+        "doors": 4,
+        "groundClearance": "185 mm",
+        "cargoCapacity": "15 Passengers + Luggage",
+        "interiorColor": "Gray Commuter Vinyl",
+        "upholstery": "Easy-Clean Commercial Fabric"
+      },
+      "history": {
+        "origin": "Factory Brand New Import",
+        "customsStatus": "Duty Fully Paid",
+        "registrationStatus": "First Registration Ready",
+        "accidentHistory": "Zero Mileage · Factory New",
+        "serviceHistory": "Pre-Delivery Certified",
+        "keysIncluded": 2,
+        "warranty": "24-Month Mayor Motors Support"
+      },
+      "safetyFeatures": [
+        "ABS, EBD & Electronic Stability Control",
+        "Multi-Airbag Occupant Protection System",
+        "Reverse Camera with Parking Sensors",
+        "Blind Spot Monitoring & Rear Alert",
+        "Tire Pressure Monitoring System (TPMS)",
+        "ISOFIX Child Seat Anchors"
+      ],
+      "comfortFeatures": [
+        "Dual-Zone Automatic Climate Control",
+        "Apple CarPlay & Android Auto Display",
+        "Keyless Entry & Push-Button Start",
+        "Power Adjustable Leather Seats",
+        "Bluetooth Hands-Free & USB-C Fast Charging",
+        "Multi-Function Steering Wheel Controls"
+      ],
+      "priceUsd": 37742,
+      "colorHex": "#F1F5F9",
+      "seats": 15,
+      "featured": false,
+      "reservedUnits": 0,
+      "gallery": [
+        {
+          "url": "/src/assets/images/car_highlander_white_1798531803780.jpg",
+          "label": "Exterior Front 3/4 View"
+        },
+        {
+          "url": "/src/assets/images/car_rear_three_quarter_1798545668422.jpg",
+          "label": "Rear Quarter & LED Taillights"
+        },
+        {
+          "url": "/src/assets/images/car_interior_cockpit_1798545667697.jpg",
+          "label": "Driver Cockpit & Digital Cluster"
+        },
+        {
+          "url": "/src/assets/images/car_interior_rear_cabin_1798545668485.jpg",
+          "label": "Rear Passenger Cabin & Roof"
+        },
+        {
+          "url": "/src/assets/images/car_engine_bay_detail_1798545669523.jpg",
+          "label": "Inspected Engine Bay"
+        },
+        {
+          "url": "/src/assets/images/car_wheel_brake_detail_1798545670090.jpg",
+          "label": "Alloy Wheel & Braking Assembly"
+        }
+      ],
+      "updatedAt": "2026-12-29T08:39:46.505Z"
+    },
+    {
+      "id": "veh_sienna_2023",
+      "stockCode": "MM-BUS-028",
+      "vin": "5TDYSKFC7PS091842",
+      "year": 2023,
+      "make": "Toyota",
+      "model": "Sienna",
+      "trim": "Platinum AWD Hybrid",
+      "category": "Bus & Van",
+      "condition": "Foreign Used",
+      "priceNgn": 69000000,
+      "mileageKm": 20500,
+      "transmission": "Automatic",
+      "fuelType": "Hybrid",
+      "drivetrain": "AWD",
+      "engine": "2.5L Hybrid 4-Cyl",
+      "color": "Blueprint Blue",
+      "imageUrl": "/src/assets/images/car_lexus_blue_1798531804170.jpg",
+      "status": "Available",
+      "stockByLocation": {
+        "agbor_hq": 1,
+        "asaba_hub": 1,
+        "lagos_yard": 1
+      },
+      "onlineListed": true,
+      "onlineAllocation": 3,
+      "highlights": [
+        "Built-In Vacuum & Fridge",
+        "Rear Entertainment Screen",
+        "Power Sliding Doors"
+      ],
+      "description": "Top-of-the-range 2023 Toyota Sienna Platinum Hybrid with executive ottoman captain chairs, rear entertainment screen, quad-zone climate, and astonishing fuel economy.",
+      "specs": {
+        "horsepower": "245 hp combined",
+        "torque": "239 Nm + Electric",
+        "cylinders": "2.5L Hybrid Inline-4",
+        "fuelEconomy": "6.7 L / 100 km combined",
+        "fuelTankLiters": 68,
+        "doors": 5,
+        "groundClearance": "162 mm",
+        "cargoCapacity": "2,129 Liters",
+        "interiorColor": "Noble Brown Leather",
+        "upholstery": "Premium Leather"
+      },
+      "history": {
+        "origin": "US Clean Title Import",
+        "customsStatus": "Duty Fully Paid",
+        "registrationStatus": "Unregistered Foreign Used (Tokunbo)",
+        "accidentHistory": "Clean — Zero Accidents Reported",
+        "serviceHistory": "Inspected at Agbor HQ",
+        "keysIncluded": 2,
+        "warranty": "12-Month Okobist Powertrain Cover"
+      },
+      "safetyFeatures": [
+        "ABS, EBD & Electronic Stability Control",
+        "Multi-Airbag Occupant Protection System",
+        "Reverse Camera with Parking Sensors",
+        "Blind Spot Monitoring & Rear Alert",
+        "Tire Pressure Monitoring System (TPMS)",
+        "ISOFIX Child Seat Anchors"
+      ],
+      "comfortFeatures": [
+        "Dual-Zone Automatic Climate Control",
+        "Apple CarPlay & Android Auto Display",
+        "Keyless Entry & Push-Button Start",
+        "Power Adjustable Leather Seats",
+        "Bluetooth Hands-Free & USB-C Fast Charging",
+        "Multi-Function Steering Wheel Controls"
+      ],
+      "priceUsd": 44516,
+      "colorHex": "#2563EB",
+      "seats": 7,
+      "featured": false,
+      "reservedUnits": 0,
+      "gallery": [
+        {
+          "url": "/src/assets/images/car_lexus_blue_1798531804170.jpg",
+          "label": "Exterior Front 3/4 View"
+        },
+        {
+          "url": "/src/assets/images/car_rear_three_quarter_1798545668422.jpg",
+          "label": "Rear Quarter & LED Taillights"
+        },
+        {
+          "url": "/src/assets/images/car_interior_cockpit_1798545667697.jpg",
+          "label": "Driver Cockpit & Digital Cluster"
+        },
+        {
+          "url": "/src/assets/images/car_interior_rear_cabin_1798545668485.jpg",
+          "label": "Rear Passenger Cabin & Roof"
+        },
+        {
+          "url": "/src/assets/images/car_engine_bay_detail_1798545669523.jpg",
+          "label": "Inspected Engine Bay"
+        },
+        {
+          "url": "/src/assets/images/car_wheel_brake_detail_1798545670090.jpg",
+          "label": "Alloy Wheel & Braking Assembly"
+        }
+      ],
+      "updatedAt": "2026-12-29T09:39:46.505Z"
+    },
+    {
+      "id": "veh_sprinter_2022",
+      "stockCode": "MM-BUS-029",
+      "vin": "W1Z4EBHY8NT091842",
+      "year": 2022,
+      "make": "Mercedes-Benz",
+      "model": "Sprinter 314",
+      "trim": "Executive Tourer 14-Seater",
+      "category": "Bus & Van",
+      "condition": "Foreign Used",
+      "priceNgn": 74500000,
+      "mileageKm": 39200,
+      "transmission": "Automatic",
+      "fuelType": "Diesel",
+      "drivetrain": "RWD",
+      "engine": "2.1L Turbo Diesel",
+      "color": "Obsidian Black",
+      "imageUrl": "/src/assets/images/car_mercedes_black_1798531804254.jpg",
+      "status": "Available",
+      "stockByLocation": {
+        "agbor_hq": 1,
+        "asaba_hub": 0,
+        "lagos_yard": 1
+      },
+      "onlineListed": true,
+      "onlineAllocation": 2,
+      "highlights": [
+        "VIP Reclining Seats",
+        "Dual Roof AC",
+        "USB Ports Per Row"
+      ],
+      "description": "Executive shuttle 2022 Mercedes-Benz Sprinter 314 ideal for hotel airport transfers, VIP corporate shuttles, and church/diplomatic group travel.",
+      "specs": {
+        "horsepower": "143 hp @ 3,800 rpm",
+        "torque": "330 Nm @ 1,200 rpm",
+        "cylinders": "2.1L Inline-4 Turbo Diesel",
+        "fuelEconomy": "9.6 L / 100 km combined",
+        "fuelTankLiters": 71,
+        "doors": 4,
+        "groundClearance": "190 mm",
+        "cargoCapacity": "14 VIP Passengers",
+        "interiorColor": "Black Diamond Leatherette",
+        "upholstery": "VIP Touring Leather"
+      },
+      "history": {
+        "origin": "Europe Direct Import",
+        "customsStatus": "Duty Fully Paid",
+        "registrationStatus": "Unregistered Foreign Used (Tokunbo)",
+        "accidentHistory": "Clean — Zero Accidents Reported",
+        "serviceHistory": "Full Dealer Service Log",
+        "keysIncluded": 2,
+        "warranty": "12-Month Okobist Powertrain Cover"
+      },
+      "safetyFeatures": [
+        "ABS, EBD & Electronic Stability Control",
+        "Multi-Airbag Occupant Protection System",
+        "Reverse Camera with Parking Sensors",
+        "Blind Spot Monitoring & Rear Alert",
+        "Tire Pressure Monitoring System (TPMS)",
+        "ISOFIX Child Seat Anchors"
+      ],
+      "comfortFeatures": [
+        "Dual-Zone Automatic Climate Control",
+        "Apple CarPlay & Android Auto Display",
+        "Keyless Entry & Push-Button Start",
+        "Power Adjustable Leather Seats",
+        "Bluetooth Hands-Free & USB-C Fast Charging",
+        "Multi-Function Steering Wheel Controls"
+      ],
+      "priceUsd": 48065,
+      "colorHex": "#18181B",
+      "seats": 14,
+      "featured": false,
+      "reservedUnits": 0,
+      "gallery": [
+        {
+          "url": "/src/assets/images/car_mercedes_black_1798531804254.jpg",
+          "label": "Exterior Front 3/4 View"
+        },
+        {
+          "url": "/src/assets/images/car_rear_three_quarter_1798545668422.jpg",
+          "label": "Rear Quarter & LED Taillights"
+        },
+        {
+          "url": "/src/assets/images/car_interior_cockpit_1798545667697.jpg",
+          "label": "Driver Cockpit & Digital Cluster"
+        },
+        {
+          "url": "/src/assets/images/car_interior_rear_cabin_1798545668485.jpg",
+          "label": "Rear Passenger Cabin & Roof"
+        },
+        {
+          "url": "/src/assets/images/car_engine_bay_detail_1798545669523.jpg",
+          "label": "Inspected Engine Bay"
+        },
+        {
+          "url": "/src/assets/images/car_wheel_brake_detail_1798545670090.jpg",
+          "label": "Alloy Wheel & Braking Assembly"
+        }
+      ],
+      "updatedAt": "2026-12-29T10:39:46.505Z"
+    },
+    {
+      "id": "veh_coaster_2022",
+      "stockCode": "MM-BUS-030",
+      "vin": "JTGFA3CP806019284",
+      "year": 2022,
+      "make": "Toyota",
+      "model": "Coaster",
+      "trim": "Deluxe 30-Seater",
+      "category": "Bus & Van",
+      "condition": "Foreign Used",
+      "priceNgn": 96000000,
+      "mileageKm": 32400,
+      "transmission": "Manual",
+      "fuelType": "Diesel",
+      "drivetrain": "RWD",
+      "engine": "4.0L N04C Turbo Diesel",
+      "color": "Pearl White",
+      "imageUrl": "/src/assets/images/car_highlander_white_1798531803780.jpg",
+      "status": "Available",
+      "stockByLocation": {
+        "agbor_hq": 1,
+        "asaba_hub": 1,
+        "lagos_yard": 1
+      },
+      "onlineListed": true,
+      "onlineAllocation": 3,
+      "highlights": [
+        "30 High-Back Seats",
+        "Full Roof AC Ducts",
+        "Schools & Staff Shuttle"
+      ],
+      "description": "Durable 2022 Toyota Coaster Deluxe 30-seater bus designed for schools, universities, ministries, churches, and corporate staff transportation with strong diesel torque.",
+      "specs": {
+        "horsepower": "150 hp @ 2,500 rpm",
+        "torque": "420 Nm @ 1,400 rpm",
+        "cylinders": "4.0L Inline-4 Turbo Diesel",
+        "fuelEconomy": "14.5 L / 100 km combined",
+        "fuelTankLiters": 95,
+        "doors": 2,
+        "groundClearance": "185 mm",
+        "cargoCapacity": "30 Passengers",
+        "interiorColor": "Beige & Gray Fabric",
+        "upholstery": "Heavy-Duty High-Back Cloth"
+      },
+      "history": {
+        "origin": "Japan / Middle East Clean Import",
+        "customsStatus": "Duty Fully Paid (C-Number Verified)",
+        "registrationStatus": "Unregistered Foreign Used (Tokunbo)",
+        "accidentHistory": "Clean — Zero Accidents Reported",
+        "serviceHistory": "Full Okobist Pre-Sale Check",
+        "keysIncluded": 2,
+        "warranty": "12-Month Okobist Powertrain Cover"
+      },
+      "safetyFeatures": [
+        "ABS, EBD & Electronic Stability Control",
+        "Multi-Airbag Occupant Protection System",
+        "Reverse Camera with Parking Sensors",
+        "Blind Spot Monitoring & Rear Alert",
+        "Tire Pressure Monitoring System (TPMS)",
+        "ISOFIX Child Seat Anchors"
+      ],
+      "comfortFeatures": [
+        "Dual-Zone Automatic Climate Control",
+        "Apple CarPlay & Android Auto Display",
+        "Keyless Entry & Push-Button Start",
+        "Power Adjustable Leather Seats",
+        "Bluetooth Hands-Free & USB-C Fast Charging",
+        "Multi-Function Steering Wheel Controls"
+      ],
+      "priceUsd": 61935,
+      "colorHex": "#F1F5F9",
+      "seats": 30,
+      "featured": false,
+      "reservedUnits": 0,
+      "gallery": [
+        {
+          "url": "/src/assets/images/car_highlander_white_1798531803780.jpg",
+          "label": "Exterior Front 3/4 View"
+        },
+        {
+          "url": "/src/assets/images/car_rear_three_quarter_1798545668422.jpg",
+          "label": "Rear Quarter & LED Taillights"
+        },
+        {
+          "url": "/src/assets/images/car_interior_cockpit_1798545667697.jpg",
+          "label": "Driver Cockpit & Digital Cluster"
+        },
+        {
+          "url": "/src/assets/images/car_interior_rear_cabin_1798545668485.jpg",
+          "label": "Rear Passenger Cabin & Roof"
+        },
+        {
+          "url": "/src/assets/images/car_engine_bay_detail_1798545669523.jpg",
+          "label": "Inspected Engine Bay"
+        },
+        {
+          "url": "/src/assets/images/car_wheel_brake_detail_1798545670090.jpg",
+          "label": "Alloy Wheel & Braking Assembly"
+        }
+      ],
+      "updatedAt": "2026-12-29T11:39:46.505Z"
+    }
+  ],
+  "orders": [
+    {
+      "customerName": "hhhh",
+      "customerEmail": "uzorbenny51@gmail.com",
+      "customerPhone": "09135791441",
+      "deliveryAddress": "Pickup at 165 Old Lagos/Asaba Rd., Agbor",
+      "fulfillment": "pickup_agbor",
+      "paymentMethod": "financing_deposit",
+      "paymentProvider": "Mayor Motors Financing Deposit Desk",
+      "paymentStatus": "Sandbox Verified",
+      "subtotalNgn": 46500000,
+      "feesNgn": 250000,
+      "totalChargedNgn": 46750000,
+      "status": "Confirmed",
+      "items": [
+        {
+          "vehicleId": "veh_camry_2024",
+          "vehicleTitle": "2024 Toyota Camry XSE Sport V6",
+          "vin": "4T1K61AK6RU209412",
+          "purchaseType": "full_purchase",
+          "sourceLocationId": "asaba_hub",
+          "unitPriceNgn": 46500000,
+          "amountChargedNgn": 46500000,
+          "quantity": 1
+        }
+      ],
+      "id": "ord_b9d71f25b1",
+      "reference": "MM-2026-1041",
+      "createdAt": "2026-12-29T11:48:13.534Z",
+      "updatedAt": "2026-12-29T11:48:13.534Z"
+    }
+  ],
+  "financingRequests": [],
+  "inspections": [],
+  "syncLog": [
+    {
+      "id": "log_84cd827c31",
+      "timestamp": "2026-12-29T11:48:13.534Z",
+      "type": "order_created",
+      "summary": "Order MM-2026-1041 placed by hhhh (1 vehicle) — stock deducted live.",
+      "actor": "Online Storefront",
+      "location": "Agbor HQ"
+    },
+    {
+      "id": "log_6c7d7d0409",
+      "timestamp": "2026-12-29T11:47:09.968Z",
+      "type": "vehicle_added",
+      "summary": "Initialized multi-location inventory sync across Agbor HQ, Asaba Hub, and Lagos Yard (8 models).",
+      "actor": "System Sync",
+      "location": "All Branches"
+    }
+  ]
+}

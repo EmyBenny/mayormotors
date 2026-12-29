@@ -1,0 +1,6 @@
+{
+  "name": "Mayor Motors",
+  "description": "Online car showroom, financing calculator, secure checkout, and real-time multi-location dealership inventory platform for Mayor Motors (Okobist Auto Dealers Nig. Ltd., Agbor, Delta State).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

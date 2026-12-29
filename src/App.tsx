@@ -397,7 +397,7 @@ export default function App() {
               type="button"
               aria-label={`Open cart (${cart.length} ${cart.length === 1 ? 'item' : 'items'})`}
               onClick={() => setCartOpen(true)}
-              className="relative inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-white/15 bg-[#12141A] text-white transition-colors hover:border-white/30 hover:bg-white/10 sm:h-auto sm:w-auto sm:gap-2 sm:border-transparent sm:bg-[#DC2626] sm:px-4 sm:py-2 sm:text-sm sm:font-semibold sm:whitespace-nowrap sm:hover:bg-[#B91C1C]"
+              className="relative inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-[#DC2626]/40 bg-[#DC2626]/10 text-[#DC2626] transition-colors hover:bg-[#DC2626]/20 sm:h-auto sm:w-auto sm:gap-2 sm:border-transparent sm:bg-[#DC2626] sm:px-4 sm:py-2 sm:text-sm sm:font-semibold sm:text-white sm:whitespace-nowrap sm:hover:bg-[#B91C1C]"
             >
               <ShoppingBag className="h-4 w-4" />
               <span className="hidden sm:inline">Cart ({cart.length})</span>
